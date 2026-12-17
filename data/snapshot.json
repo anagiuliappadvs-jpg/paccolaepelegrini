@@ -1,20 +1,20 @@
 {
-  "atualizadoEm": "2026-12-16T14:02:25.148Z",
+  "atualizadoEm": "2026-12-17T14:01:47.777Z",
   "conta": {
     "username": "paccolaepelegrini",
     "nome": "Paccola & Pelegrini Advogados Associados",
-    "foto": "https://scontent.fbau2-1.fna.fbcdn.net/v/t51.82787-15/731158101_18230279089316302_1652449313217942352_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Yvd0UdO0CqUQ7kNvwHXz87D&_nc_oc=AdouwtD7pOpAqL7q0LfD33cqnURbpiP7MsV3W7EAOdgOc0JJuCoqkmfRPtrKNDnn9D8FUj4bcFvikeh1fJ-eazow&_nc_zt=23&_nc_ht=scontent.fbau2-1.fna&edm=AJ-jyNUEAAAA&_nc_gid=6llLCm4EHtl_3GGfp_KW9Q&oh=00_AQUkb7jFv3B0XatdPt2F1Fh7HCW6Pc7mzCZUbP6dPlhIrw&oe=6B285B46",
+    "foto": "https://scontent.fbau2-1.fna.fbcdn.net/v/t51.82787-15/731158101_18230279089316302_1652449313217942352_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Yvd0UdO0CqUQ7kNvwGBGBqa&_nc_oc=AdoxrUxR5llIoJjYneWSjudu2PDVSfvt4w8EUPh_nMZ09iopF_90tNWbbDr12-LkMNDkPUTnfs-7Erq-5QFXLnQS&_nc_zt=23&_nc_ht=scontent.fbau2-1.fna&edm=AJ-jyNUEAAAA&_nc_gid=w0CSfHr9tiD99YTIfpx9tA&oh=00_AQUnTgubcEOmz-xtfvhKlBZAELoNzb2gb2F0sY5XaAL3Jg&oe=6B29ACC6",
     "bio": "Especializado em Direito Bancário, Saúde e Trabalhista\n⭐️ 5 estrelas no Google\n🇧🇷 + 800 clientes\n📲 (14) 99181-7400\n👇🏽 Fale conosco",
-    "seguidores": 17079,
+    "seguidores": 17145,
     "seguindo": 13,
-    "totalPosts": 814
+    "totalPosts": 815
   },
   "visaoGeral": {
-    "alcancePeriodo": 4443,
-    "visitasPerfil": 206,
-    "cliquesLink": 4,
+    "alcancePeriodo": 4003,
+    "visitasPerfil": 155,
+    "cliquesLink": 6,
     "postsNoPeriodo": 60,
-    "engajamentoMedio": 5.09
+    "engajamentoMedio": 5.13
   },
   "historico": [
     {
@@ -588,15 +588,37 @@
     {
       "data": "2026-12-16",
       "seguidores": 17079
+    },
+    {
+      "data": "2026-12-17",
+      "seguidores": 17145
     }
   ],
   "posts": [
+    {
+      "id": "18204045271389910",
+      "formato": "Reel",
+      "legenda": "Começou a primeira etapa do fim da escala 6x1, e muita empresa vai chamar os funcionários pra assinar a nova escala. Antes de assinar qualquer papel, vale parar uns minutinhos e conferir alguns pontos.\n\nO seu salário tem que continuar o mesmo, mesmo com menos horas de trabalho. A",
+      "permalink": "https://www.instagram.com/reel/DhBhPNXuKXD/",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/958111425_18248162239316302_2152416918912786747_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=r2nnvBah_94Q7kNvwHbPFr4&_nc_oc=AdpdHcio53aMx9ko347i7wDAQPnMs3LC2-J49aDB1_TofrYtJ2S_iPjI9VwIxWpwGV69lAGaaMGWHkjpzWZjOJZJ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQL3y_VcHqpSWZzer9FZf_eJ_YTu_3yV5pZgYsAy0np0iBj67DsW_ZY61UpWUWHArd8nchr724iKOQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVYxsl9fTStmPuPOAme4w6pDLlgHR8333qzyspqV9DezQ&oe=6B29BD0D",
+      "timestamp": "2026-12-16T21:00:04+0000",
+      "diaSemana": 3,
+      "hora": 18,
+      "likes": 28,
+      "comentarios": 0,
+      "salvos": 0,
+      "compartilhamentos": 8,
+      "alcance": 828,
+      "interacoes": 42,
+      "visualizacoes": 1109,
+      "engajamento": 5.07
+    },
     {
       "id": "18162587761520538",
       "formato": "Reel",
       "legenda": "O 13º caiu na conta e, no mesmo minuto, o banco descontou tudo pra pagar uma dívida? Essa situação é mais comum do que parece, principalmente nessa época do ano, e muita gente acha que não tem nada a fazer.\n\nO banco pode descontar da sua conta as parcelas de um empréstimo que voc",
       "permalink": "https://www.instagram.com/reel/Dg-8dgqOihU/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/958132865_18248044228316302_1029451003571311007_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8DhhrPj3t1sQ7kNvwHtZNCM&_nc_oc=Ado-I92bcbNNHCWiyLtR5TAZNGSppW3HoLBdwv8Y8gzjrZm2j6h2v7k5c9l6t83GJUOEc_1nMtmszmSfRibRVI_b&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQINELHP9Os7i_a_BxiOLIbjYXoK5qTDs-3BZod4saUPAwO7v5dzIvtVx2FPIPvGJS0qmj9QIr7PGA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWSDq0Pcbo2_ZEu8O8JaWLaDx7QZxt2qC-Cn_HAHwM2hw&oe=6B285D2F",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/958132865_18248044228316302_1029451003571311007_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8DhhrPj3t1sQ7kNvwFiFtGd&_nc_oc=Adr825KynCmVKIcgH925OwcTAQxzBqmKFclZ49y4PJh75_T0Xk2b2ixLORw8thmEDy68LP1kEpA7o4HPpwShafHw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQIMhBbxO2brD8EQkXgXLnaGHZLU1UfeZ0BAgxl8UvDpwsHIRV7f_sY_OvJXY1j4L7eOBxivdyCgzw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQV0rXOmZmZsT9ZHgaybPVWZVzE5spRGxm3C_IbiiLB4tA&oe=6B29AEAF",
       "timestamp": "2026-12-15T21:00:05+0000",
       "diaSemana": 2,
       "hora": 18,
@@ -604,17 +626,17 @@
       "comentarios": 0,
       "salvos": 2,
       "compartilhamentos": 4,
-      "alcance": 662,
+      "alcance": 757,
       "interacoes": 21,
-      "visualizacoes": 866,
-      "engajamento": 3.17
+      "visualizacoes": 1012,
+      "engajamento": 2.77
     },
     {
       "id": "18207807211376898",
       "formato": "Reel",
       "legenda": "Planejamos tudo com meses de antecedência, pegamos um voo de 5 horas e, quando chegamos, o lugar não tinha nada a ver com o anúncio. As fotos tinham sido alteradas com inteligência artificial, e a gente só descobriu com mala na mão, em pleno Réveillon, com a cidade toda lotada.\n\n",
       "permalink": "https://www.instagram.com/reel/Dg8Xo8ru-Yf/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/958838484_18247955959316302_9008879602798328_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=eklF9Pjv33wQ7kNvwG--CAW&_nc_oc=AdpGe1UgChnopOvgRf_JSIVl-SXCTXZL74_gaN882Ga9jMuyLSSLaCnW-A6BM35KE2TOzZ45JCr_mh1z9fSWDH7h&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQLMz9NuIwfFJEzfeM55hpabYjL-kUQrzzTdWwWpwgfvQWIK2xLDcg4VQ29Ox1cOzZFdWgheBLU2zg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXOztJcfZsBxalw2WsWbRRqQwfF-Ymw-vOVt3wAKRLjsQ&oe=6B28653A",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/958838484_18247955959316302_9008879602798328_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Zgqjwbt51qYQ7kNvwENwoZ7&_nc_oc=Adp6Bb9EZm4Sgu-FQV3sTEYkGdPDEArhGaLepmLRsiOxVM62Sm3FqsMsKGAbzkfsJhoMr57SrUIwRR6a-QG1r8Ds&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQKU1FTyqZJNBAKPnbJ1M8QyyIfbtGiN1EMO-Kk0YjaZ3KhImbJvivZha0gY0zcZ-5fNUN6wJxYloA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUOT8izZNzH9JlGRx3aaHYqg3nlYPU9f-KHxUpQaw3eGA&oe=6B29B6BA",
       "timestamp": "2026-12-14T21:00:06+0000",
       "diaSemana": 1,
       "hora": 18,
@@ -622,53 +644,53 @@
       "comentarios": 0,
       "salvos": 1,
       "compartilhamentos": 2,
-      "alcance": 661,
+      "alcance": 675,
       "interacoes": 25,
-      "visualizacoes": 843,
-      "engajamento": 3.78
+      "visualizacoes": 865,
+      "engajamento": 3.7
     },
     {
       "id": "17893351368479429",
       "formato": "Reel",
       "legenda": "Senta aqui rapidinho e responde com sinceridade: sua empresa tem esses 3 documentos? \n\nCódigo de Conduta: mostra como todo mundo deve se comportar dentro da empresa, do respeito entre a equipe até a relação com os clientes.\n\nPolíticas Internas: são as regras mais específicas, com",
       "permalink": "https://www.instagram.com/reel/Dgz_lq6h1uK/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/958111045_2189589471931134_1981927603713699248_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QZ-vuQp_rAAQ7kNvwEMegOU&_nc_oc=AdqLJOBseG37OmuqqJYCfmyFrpL2mMM48MDQ8A1vwClIfvyrJRf0wkCPhjQcaGuEHCwA9Oh-LGtSo_epQtGdvB79&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQKnkkZv0mzrKltcQB8DtydfFw3z-lAlejpWZYOyz8RfmLORwPtKpqRi74MNGiYDVyc4iQoYFQTTXQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQX12sBI0qWemyuvc67PaL5bEAfHjacJSYlTUZW1aJGc2Q&oe=6B2875ED",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/958111045_2189589471931134_1981927603713699248_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QZ-vuQp_rAAQ7kNvwHi8u-U&_nc_oc=AdpWHc2Ty0zvIlBjSkphpl4Y_LonLXiidRxHlhUN_Vf0SNxc7IERrBFuQt6wKeHe9HzplouuQV0GKqo2QE9jEJlj&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQLTAm4RjeBDh5nKBS8zs_TouHA17AvNSX7_3Ly0zt1S_AtDWNuxXOKr_SV1rXN-mIEm_WED9D2ixw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVz6cktFUZLk7lq5wVHaHuJDHUCZpldi8H-mTzaRu4m-g&oe=6B29C76D",
       "timestamp": "2026-12-11T14:57:50+0000",
       "diaSemana": 5,
       "hora": 11,
-      "likes": 19,
+      "likes": 20,
       "comentarios": 1,
       "salvos": 0,
       "compartilhamentos": 2,
-      "alcance": 1524,
-      "interacoes": 25,
-      "visualizacoes": 1922,
-      "engajamento": 1.64
+      "alcance": 1535,
+      "interacoes": 26,
+      "visualizacoes": 1939,
+      "engajamento": 1.69
     },
     {
       "id": "17999309361116609",
       "formato": "Reel",
       "legenda": "Foi quase… 😢 \n\n#direitotrabalhistas #viralvideos #fypシ",
       "permalink": "https://www.instagram.com/reel/DgyEiMvOrKz/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/946698722_18247544722316302_1552071930629232872_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HPooB-w2jdQQ7kNvwF0tAzv&_nc_oc=AdrxWX1-yJbwwMQzNDh39AOnBl0WicuEFnMeCznq_lYauvuivHDr9bc58aY3otgL0P0TcAtssuih0Zi8IVShJty4&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJkPEMWwFXNjLUZfrgKfrPbEWqMBLX4im_WJ8r33mgkMWT67sa4vbJaF1GoPMmzCx6XEMZ7PIjXXw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQV43koUwWjNCOeflJLXMAGDO1ZN-3YLNF4fJNAFT0CI_A&oe=6B288479",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/946698722_18247544722316302_1552071930629232872_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HPooB-w2jdQQ7kNvwHtMbp5&_nc_oc=Adpq4-nWWdm4yB-H9syx3buWHOjsZmVBZx68pIGQ1tw6boGfJ4YwlkTp-igDUDdLSgBbG4GfMdrDEbQHo7hccjPD&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQI6WBuDKgvyPnc4GXcRS9f4y7CPqp3ydUfXVnAncMoIjI8T98kivlz5Ola9AeeqEO2-hXKOUvIreg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUYhFN-NH-QVF4rT-uxoSzR1XQK5B90U6NeLc0GX05Zzg&oe=6B29D5F9",
       "timestamp": "2026-12-10T21:00:05+0000",
       "diaSemana": 4,
       "hora": 18,
-      "likes": 95,
+      "likes": 96,
       "comentarios": 2,
       "salvos": 5,
       "compartilhamentos": 11,
-      "alcance": 2689,
-      "interacoes": 114,
-      "visualizacoes": 3499,
-      "engajamento": 4.24
+      "alcance": 2704,
+      "interacoes": 115,
+      "visualizacoes": 3524,
+      "engajamento": 4.25
     },
     {
       "id": "18362990293171625",
       "formato": "Reel",
       "legenda": "Não ter um departamento jurídico é a realidade da maioria das micro e pequenas empresas. O risco está em só buscar orientação quando o problema já está instalado.\n\nUma assessoria jurídica preventiva acompanha o dia a dia da sua empresa: contratos, relações com bancos, decisões im",
       "permalink": "https://www.instagram.com/reel/DgvfqSPOPay/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/944807619_1810839189984225_1259394475815573201_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bsGMcCRWMCkQ7kNvwETyEjc&_nc_oc=AdqhX2wvAZoGg9bJb5Q3EAXlfxtoGoV-RbPfHyqn8wLn7MSO36_vBckHoA9-tUZ8Fkw6h4OU8rYe1ajddXK0SI_W&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJVJoHvvTa0uUyBOu0wBYeq4QwkJofilOg5gvSXEpcDZCNh2jtFCCzkFDvaZnsGv9jxTvFUGN76og&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQV1SsL4zKt_7PRexSkU3dDpW08Jq9_ro20x4SQVpvGlCw&oe=6B2880A5",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/944807619_1810839189984225_1259394475815573201_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9Kti7EBy--EQ7kNvwHe59QP&_nc_oc=AdriLFFHiRcCEvqQd5Eu-n1MmEhmpEkZddfkizBPWV7zQ-lmaLaJ-Xu_mepdtVehlH3pkg9eQ8Xw037wZPkHJUjO&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQKbCPCuGNV0WP87He0_OzUiRRILQSKiRtMLIUl8MZGnWUivr9sUfldDdMPAYhkjNQa4Bl65ETzjPQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXzNvgX8J2EtoMJ5qWaPMykPrYzh2PJfihP6Ax0boTeAA&oe=6B29D225",
       "timestamp": "2026-12-09T21:00:07+0000",
       "diaSemana": 3,
       "hora": 18,
@@ -676,35 +698,35 @@
       "comentarios": 2,
       "salvos": 3,
       "compartilhamentos": 3,
-      "alcance": 878,
+      "alcance": 890,
       "interacoes": 32,
-      "visualizacoes": 1212,
-      "engajamento": 3.64
+      "visualizacoes": 1228,
+      "engajamento": 3.6
     },
     {
       "id": "18346005601262703",
       "formato": "Carrossel",
       "legenda": "Vai viajar de avião? Então já salva essas 4 respostas para não esquecer seus direitos caso aconteça algum imprevisto durante o voo! \nSaber o que solicitar à companhia aérea pode fazer toda a diferença na hora de garantir seus direitos como passageiro.\nCompartilhe com quem também ",
       "permalink": "https://www.instagram.com/p/Dgs68kAmX2C/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/952264214_18247355572316302_790578548553242944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sXcXYscw8csQ7kNvwEF6KME&_nc_oc=Adr495u4Ku0k5cWaRU1sLOfNCgYxPz7Bxo3k0Q1sa2-6-gKqUjbkuy3KJupd6fvBEDSVwP00JH6bIbouUcf_Tn_m&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVNjEr17BWkRuevt03Bczi5th0yoEPoDmL_Z2Q4UefPJg&oe=6B2886F6",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/952264214_18247355572316302_790578548553242944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sXcXYscw8csQ7kNvwEG-bc3&_nc_oc=AdoFFmrQDaMWqAxJJBhXOe3BdxMxFJbI60vA9bxqFhLKufcHkfCfQcgT96ccmYfG8k3JbiOCqAJZA_twBxD3AKhp&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQX0Om3toCQpOA2FAdTOzy14uaHqehXZaD8tyuURqO_A_w&oe=6B29D876",
       "timestamp": "2026-12-08T21:00:01+0000",
       "diaSemana": 2,
       "hora": 18,
-      "likes": 80,
-      "comentarios": 2,
-      "salvos": 87,
-      "compartilhamentos": 36,
-      "alcance": 2460,
-      "interacoes": 209,
+      "likes": 97,
+      "comentarios": 3,
+      "salvos": 112,
+      "compartilhamentos": 48,
+      "alcance": 2723,
+      "interacoes": 264,
       "visualizacoes": null,
-      "engajamento": 8.5
+      "engajamento": 9.7
     },
     {
       "id": "17903714145681339",
       "formato": "Reel",
       "legenda": "Antecipar o 13º pelo banco parece uma ótima ideia, né? Mas antes de aceitar, vale prestar atenção em alguns cuidados.\n\nA antecipação não é o seu 13º caindo mais cedo. É um empréstimo, e você devolve com juros quando o benefício cair. Por isso, antes de assinar, leia o contrato co",
       "permalink": "https://www.instagram.com/reel/DgqWO-RBjW7/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/946112070_18247275325316302_5557076284043764105_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=siSdqTI5wqwQ7kNvwGES21_&_nc_oc=Ado84t4JUYXV0tO77PjeOSd-teD5lrmRBrwXKimasFUZFJfEdKGi1feaWadlP7knFljgXlFJLxDLeTXm33kdBpgy&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJejSQkqnMy6bD3JzAbpA5hICoL7hAu5OBgvPer2jTu9yeR8gPIm8mJ_7b7BFLbOTbDhf_M_AnqBg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQU-np6aClhCjlSbpGxuxqF7qIumRt0aLauht1N-Ts6CNQ&oe=6B2878CE",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/946112070_18247275325316302_5557076284043764105_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=siSdqTI5wqwQ7kNvwG4IjoB&_nc_oc=AdoP8hIHiaEUeT1YOypgoeHAfLydEZzCwOIjP1W9KU6nnUXAtJs9MovxSVfy-XHwRufDqEUYyzLxGWg8RbAkS3nj&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQLlMUdkamkMBX2qiFiwdWlpwn9yKeG9VEBKKewjaVKmhyOxXQWIKaY7AJNzrLX3YEfE2eRN0oMOhg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQU7p500zdOTvFvvdnQ8fpSdxD4m0VxKBlo91ptGK3xMrA&oe=6B29CA4E",
       "timestamp": "2026-12-07T21:05:06+0000",
       "diaSemana": 1,
       "hora": 18,
@@ -712,17 +734,17 @@
       "comentarios": 1,
       "salvos": 1,
       "compartilhamentos": 1,
-      "alcance": 649,
+      "alcance": 654,
       "interacoes": 22,
-      "visualizacoes": 893,
-      "engajamento": 3.39
+      "visualizacoes": 902,
+      "engajamento": 3.36
     },
     {
       "id": "18093086723259483",
       "formato": "Reel",
       "legenda": "Alexa, amenize a situação! \n\n#advocacia #paccolaepelegrini #reelsfypシ",
       "permalink": "https://www.instagram.com/reel/Dgh87kexAmc/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/945554133_1847158299799517_4543426339068877998_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=IynQdrmpUiUQ7kNvwGt1zi0&_nc_oc=AdpYURPtgJ8h0_ZVKNi_h8geEDVLbc4gB8Io2A4n4lySP3RJCPPuendZMeRGYq9sSQNyrUwr0AqOCluYLkXJGUYa&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQLVgL__gV0ARXshxLZY5GUjPyYQqYQBqTyHZXOusFpcjXj7YvecJiglqFUT8wa8JAfovG0jBkQltw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWHyeGemmbXfWuXSIZWViTSYRebAziWHwDecalaDtIHPQ&oe=6B2866FB",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/945554133_1847158299799517_4543426339068877998_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=IynQdrmpUiUQ7kNvwGiaPN8&_nc_oc=AdqXwxX7UaDXPMlRzMIjVrNcUbELGXbLz27r1lRpmIHplprseXO8mQihdsxF8OXhyVOF-qSi8ijO2IGA1vq8MWhx&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQLL8Jebk4AUNNkCt6bspeVp59q_Aj9a4db2jQyr3BMrOt89eXwaF1QIHfy8rl69Hi3XamJf_S8H7A&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQUeZaOtBTv_v47fX7thWSj49bVT1YgaN37D-X64g041FQ&oe=6B29B87B",
       "timestamp": "2026-12-04T14:48:03+0000",
       "diaSemana": 5,
       "hora": 11,
@@ -730,17 +752,17 @@
       "comentarios": 5,
       "salvos": 4,
       "compartilhamentos": 24,
-      "alcance": 2225,
+      "alcance": 2234,
       "interacoes": 194,
-      "visualizacoes": 3100,
-      "engajamento": 8.72
+      "visualizacoes": 3113,
+      "engajamento": 8.68
     },
     {
       "id": "18349904797248256",
       "formato": "Reel",
       "legenda": "Fui ler os comentários de quem trabalha em banco, e muita coisa que eu li, a gente vive falando aqui.\n\nGerente tem meta pra bater, e é assim que aparece aquele seguro embutido no empréstimo que ninguém te explicou. Isso é venda casada e é proibido. Por isso, sempre que der, resol",
       "permalink": "https://www.instagram.com/reel/DggC6NyO_Pu/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/942677867_18247014439316302_4636329073683684011_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=tig4LiEDhG8Q7kNvwHnksyX&_nc_oc=AdoPViaXwQGlL6KGpXgoUJUFvdfot_Nsg96VuRxQnik-V1Udh5zO8EhbPS4GhhK8wI-tLgFduUfNSD9cRW3af8U_&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQI5Au6kuG9dPkWLNFb4xE9BN_SstvalIg71xrnX_N43l2tOO5SNMX0ljgDjyFnfbhXozSJaT1bc6A&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQU9A-jVzGqsznGcvdHVQdeEjtLi9M_2RAQXNfYP7IqIYA&oe=6B287971",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/942677867_18247014439316302_4636329073683684011_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=uBXW7pX46ZcQ7kNvwHIdS1C&_nc_oc=AdoaVwW02mJMQOo2_7L1dyYZgOdlDfe8b6BOpzPuJN4uhi9SVIeyx0qQ6su-hBhVufcXcf0yajH6C5mQEXNSnzkI&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQIWySVIt1vcVvDDkM_jzDrGOxQwh0cCHYblBQrM9PhhBgyovwZ38PxiollC8YmIJsYxPh_hbQEGQA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVuAUYcQef4W6RhmZmdbKHpg_IvCgWq-wEbxKZp21vIoQ&oe=6B29CAF1",
       "timestamp": "2026-12-03T21:00:06+0000",
       "diaSemana": 4,
       "hora": 18,
@@ -748,17 +770,17 @@
       "comentarios": 1,
       "salvos": 13,
       "compartilhamentos": 6,
-      "alcance": 2085,
+      "alcance": 2090,
       "interacoes": 131,
-      "visualizacoes": 2512,
-      "engajamento": 6.28
+      "visualizacoes": 2523,
+      "engajamento": 6.27
     },
     {
       "id": "17929621029446190",
       "formato": "Reel",
       "legenda": "Você escolheu o nome, fez a logo, montou a loja... e o nome não era seu sem registro no INPI você não tem exclusividade, e se o nome já for de outra pessoa você pode ter que trocar tudo, da fachada ao Instagram.\n\nAntes de qualquer coisa, pesquisa! Manda pra quem tá abrindo uma ma",
       "permalink": "https://www.instagram.com/reel/DgdeIJgOmnM/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/934998915_1134012136297418_3036427121066589518_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=CaOFU3Ifc4MQ7kNvwH6EH89&_nc_oc=AdpuNg67lwMo6medyBGOvkYWMyH3LpGzbwDe5E-aapsRSIyDkELqX1-_NWTFybuEgDgZKm4r952bIjGyI-ctUvR1&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJc-JUr_4hmtuTCCiyr8wopATBVRbbSLKza1MTCYGprtJdVLgB3dH9QX7ausDMdGxIiCALMyQloww&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVV9TC6HeLB5CANVciZQqTSvhOgyKo6qguKk0Y01RFtwQ&oe=6B285254",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/934998915_1134012136297418_3036427121066589518_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MeXBiqIHH78Q7kNvwFG1BTd&_nc_oc=AdoBiXVle7Sxu-Q3v3vvhMZIJpKtYWKgU7su1mAlF3GdYBKwCc4tck8IdgKxIuDk7zgUoY0evwWC2n-KAr5zyJuz&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQK2Nzf7GVEo21Ab85-jdWHUS_oyjSK9-3h52oGaUJgnj6x1U88qe6kZwm7TlbZ2iNjsOQkNuN19Kw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUIu5XAuYVIq22xT_z_lQPxk_g0wzwCoyz-sTqEK5ALEQ&oe=6B29A3D4",
       "timestamp": "2026-12-02T21:00:04+0000",
       "diaSemana": 3,
       "hora": 18,
@@ -766,17 +788,17 @@
       "comentarios": 3,
       "salvos": 0,
       "compartilhamentos": 1,
-      "alcance": 685,
+      "alcance": 690,
       "interacoes": 33,
-      "visualizacoes": 886,
-      "engajamento": 4.82
+      "visualizacoes": 891,
+      "engajamento": 4.78
     },
     {
       "id": "17990166063065799",
       "formato": "Reel",
       "legenda": "Escute com atenção! Dica valiosa 😅😅 \n\n#advocacia #paccolaepelegrini #revisãodecontrato",
       "permalink": "https://www.instagram.com/reel/Dga5VQyuLjR/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/938665657_18246829801316302_1139665713963301842_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=EiQLUc8E8l4Q7kNvwEhBczj&_nc_oc=Adq8mJwj1PEZUCl_rSyh7iJ99eSEYkG2lX5luC2LRJddaBd37DWLsPHhtOtIxYmleNzsQVpgbzwcskuiDxL001OJ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQIV9oUkighIUGWsre4lWmRmIby7WluD_xm9hwah_mC5WB3kYs46WT_0SyF7twWaLrzXpGQbmWCp7w&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWFuBkIAJlwJ-j4RP5Ar9cFp-bwsK-Ej97HA1uE6Jxxbw&oe=6B285FCD",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/938665657_18246829801316302_1139665713963301842_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=EiQLUc8E8l4Q7kNvwFvPMQu&_nc_oc=Adq3kfcMoB-50VPAY6D65osgU5ZAlvijA04JgLknTravfGXeSkAaqVVw9wG4RQaxV_oiMxrrPx4SMNWRAQ1SSrJT&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJze8M9Tp9XW6xkkg5jz72ltFHKJ1CZjOx33aDh54GTL5Q6sF-eqe95TQ-BOO8e3YnPA64mxTrMTA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXpEj6ODpwSM8gEfNTSfkr-rCy5Cfe6JPupvcq0H_w04Q&oe=6B29B14D",
       "timestamp": "2026-12-01T21:00:05+0000",
       "diaSemana": 2,
       "hora": 18,
@@ -784,17 +806,17 @@
       "comentarios": 1,
       "salvos": 1,
       "compartilhamentos": 3,
-      "alcance": 1081,
+      "alcance": 1083,
       "interacoes": 19,
-      "visualizacoes": 1913,
-      "engajamento": 1.76
+      "visualizacoes": 1919,
+      "engajamento": 1.75
     },
     {
       "id": "17902110018612861",
       "formato": "Reel",
       "legenda": "Vou te poupar de algumas horas de estudo traduzindo o fim da 6x1 pra quem não fala “juridiquês”. Começa em 16/12, são duas folgas por semana, a jornada cai pra 42 horas e o salário não pode diminuir. Salva pra mostrar pro RH em dezembro. #escala6x1 #fimda6x1 #trabalhoclt",
       "permalink": "https://www.instagram.com/reel/DgYU0SKB2S5/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/934560126_18246683296316302_8945685363613229363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Yb5IyNm0-6YQ7kNvwFEY2ex&_nc_oc=AdoGlADM-kIxKh4Iw21EvStpEY8yzokzm1uzSeFZerowSXsXlW8eHYNgEra5OBwJy3uaYVSTLFuwES0AAs_l9ama&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQKYhWH-gixnGFl5wpNp3Yxi4O2vImgUrdDi3RnYsNobhX-cfC6ROK7LyqwkEhfeew2Zprda0w7PTw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWCUVcHgIimzWpaSyqeRO4bJKHzOL60eQk76HdWfUWrUw&oe=6B28536A",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/934560126_18246683296316302_8945685363613229363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fluzsLrd2JgQ7kNvwHiOiCX&_nc_oc=AdpQGsD7nJquRM6G7LSEGqpB5hJyZpuEA55HNPddpKJSZ36ivF7no6cTMCtU7BtzswbXFXG2w3SLhMq6MbNbqzS4&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQL9Hck7pWMaj4WWzCIGm7nIFT8l5maq7ndWmMRUzqgj-ASXNWGvfJAeaj00R9h9LKjvc0AUeLTVQA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQU36eXl6GJ7bdbTtjwoNH_hkr5wduwtggopsiqFlcAnLg&oe=6B29A4EA",
       "timestamp": "2026-11-30T21:04:38+0000",
       "diaSemana": 1,
       "hora": 18,
@@ -802,17 +824,17 @@
       "comentarios": 0,
       "salvos": 3,
       "compartilhamentos": 2,
-      "alcance": 850,
+      "alcance": 852,
       "interacoes": 37,
-      "visualizacoes": 1119,
-      "engajamento": 4.35
+      "visualizacoes": 1121,
+      "engajamento": 4.34
     },
     {
       "id": "17894996796453676",
       "formato": "Reel",
       "legenda": "Qual dessas desculpas você já deu? Se você se reconheceu, saiba que existe saída, inclusive pela lei do superendividamento. Manda pra quem precisa ouvir isso #superendividamento #blackfriday #dividas",
       "permalink": "https://www.instagram.com/reel/DgQFTRURZZo/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/932339653_18246370207316302_47282765321671745_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=wF3_lRidfFoQ7kNvwEiSm7-&_nc_oc=Ado2LBxKFPHSW_HuJbs_CDfXossfw1FgmoM3_UnSA8Lxbv-C1sIvaOky_EP0AoiC0ghjdEwMWBfii3IHpdOh1Phn&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJeSopQ6NAj8k2r-QMPJ5dmzzsAnj0ZB5drK1vLgT2QyWz7sD0JdJPaYaBblMLVQ9VDPtZGYZUg2A&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUIx3ghxzM4rVQZ7Jr-547go-QWNyF54u2S1I80Wpaimg&oe=6B287263",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/932339653_18246370207316302_47282765321671745_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=wF3_lRidfFoQ7kNvwELuqHb&_nc_oc=AdrtwZdwMoqkO56ZLWFWjUcWR6saeU20bnSPHS__0-nYL281gNB1nLY1F5BRbIlllOFbR4ImZ8mhfNpVxYOGwyjB&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQKbU5ox5TujnnYMNAXE4LRai0QbOUVv8skgloI8REyVjmSCLtKzjcPsQ_nswvNRBO0R6H3j5w0EQg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWXjvRTYZL6-kmiD9-nxiSOgcpaUg6bUmPaiWezowcV2g&oe=6B29C3E3",
       "timestamp": "2026-11-27T16:14:24+0000",
       "diaSemana": 5,
       "hora": 13,
@@ -820,17 +842,17 @@
       "comentarios": 3,
       "salvos": 3,
       "compartilhamentos": 3,
-      "alcance": 1299,
+      "alcance": 1301,
       "interacoes": 69,
-      "visualizacoes": 1727,
-      "engajamento": 5.31
+      "visualizacoes": 1729,
+      "engajamento": 5.3
     },
     {
       "id": "18120319454083287",
       "formato": "Reel",
       "legenda": "É cada uma que chega a ser duas 🤣 \n\n#advocacia #direitobancário #clientes",
       "permalink": "https://www.instagram.com/reel/DgOBUA9O5qg/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/934481632_18246256600316302_9039445904813773254_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=YmQ6stHBIpIQ7kNvwE2BGJM&_nc_oc=Adp5XaNKAO8wEAL0ARSuTYHqrT4zDP5jedsMqH9C6o4RGUlaprCAFEw9j104T-iqIDNBge8K3sYyMnFAb8u02Cxo&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQLoe52mSJbFqj3fzKAf1Av6dbQmYrwtxk3JfIWR5UWxRJiht4wXv3x2fiUGg5UUdTwfCnR1WHQ3Cg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXV5MbEK_aOe_XeK394EE3mmdceImrEf4FiJoDIlr_kPg&oe=6B28796E",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/934481632_18246256600316302_9039445904813773254_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=YmQ6stHBIpIQ7kNvwESbCWt&_nc_oc=Adq6J_icfvETyeK5559FyBOntuA7BXnE5krJ4F7b4fJ-YDOdG_6dMrLNoUIIZMhH1vOJI7ZN_H2Mr8n03M3HEnsg&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQIWf32gfxfyzZK_sTIXLi_D6sY7Hr3-vdh8Ji6LMwBv2AsWAjwVHWjG4eH_fE-b60wiIj1PmAwH-g&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQV64FaUVYqyysJfW7joWfbrZc3vdEAH81kB6-t2z_9cKA&oe=6B29CAEE",
       "timestamp": "2026-11-26T21:00:05+0000",
       "diaSemana": 4,
       "hora": 18,
@@ -840,7 +862,7 @@
       "compartilhamentos": 17,
       "alcance": 2719,
       "interacoes": 137,
-      "visualizacoes": 3803,
+      "visualizacoes": 3807,
       "engajamento": 5.04
     },
     {
@@ -848,7 +870,7 @@
       "formato": "Reel",
       "legenda": "Ó eletrodoméstico que eu queria custava 3 mil. Achei anunciada por bem menos, comprei, paguei... e no outro dia chegou o e-mail: “houve um erro no anúncio, seu pedido foi cancelado” Só que não é assim que funciona! Pelo Código de Defesa do Consumidor, o preço anunciado vale como ",
       "permalink": "https://www.instagram.com/reel/DgLghw_hOto/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/932415895_18246184870316302_237240439254439255_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=vCXY3T6-1TcQ7kNvwHnw4g8&_nc_oc=Adq0wKypSX6xgN9Y0XLGusHE9uINDydk6shfEsuOAZu4J3aj-miFdxdSBuW0fTIPRlo38mA1NchAZZ3UpyieyRZO&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQIjGUksbMW9AmIiR4KoOdS2EvTG3BSBwtOyGRK8M5D-5LKD-Y2fpg2sxySssFyuSvw114lNH-VlWg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVnQz7gTbW7MNIECiAcikPsTOVPBz2-AviBkrsCZ5HRwg&oe=6B287E76",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/932415895_18246184870316302_237240439254439255_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=vCXY3T6-1TcQ7kNvwGvwAso&_nc_oc=Adp5BqsB4Moe-PLGIM0etQ3L5EOGCk25yjMtZUzNCUjZ992i0ZgVglCCk-wR4064fft7qhR49mSoWXXu0rSbfKvf&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQINZI-NMgfQT6B3nB5JHGqbjz3NMP3g9K8LDbRLk2R7S24oQdOQhcfMpMtgVNfYsYtZxoXv9kC7Gw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQV8McUqpwZ0Yu2HlcI5XSW7aDtZE6MkMPcHdCIKAJtPJA&oe=6B29CFF6",
       "timestamp": "2026-11-25T21:35:57+0000",
       "diaSemana": 3,
       "hora": 18,
@@ -856,17 +878,17 @@
       "comentarios": 4,
       "salvos": 5,
       "compartilhamentos": 6,
-      "alcance": 980,
+      "alcance": 982,
       "interacoes": 55,
-      "visualizacoes": 1295,
-      "engajamento": 5.61
+      "visualizacoes": 1297,
+      "engajamento": 5.6
     },
     {
       "id": "18124143907985289",
       "formato": "Reel",
       "legenda": "Posso fazer muitos stop the wedding!\n\n#relacionamento #stopthewedding‼️#dívidas",
       "permalink": "https://www.instagram.com/reel/DgI3v9dup1L/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/929011207_18246096610316302_7214182660630560499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JiE_Jm1j3fcQ7kNvwFUc1pX&_nc_oc=Adp8Erfw4TWzq9R8Q7KZKb4iezZbld5d4vNeW3Cnwq1DRc6vpAIgGY1ogWkmDdUU5DiJLrpNNnDPE4u3UAGGG4pZ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJqjACZrBPMTLPR6FolbuZXVpAXpPfUSCamP2_A2L5RWVUFdolHkn7LvVUeHQLDq_dbSVIx4kCZiA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWuUQaHPKZd2yn5zkUbBJO8J2KWbrxkVdPLjy-GljtM8A&oe=6B2863DE",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/929011207_18246096610316302_7214182660630560499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JiE_Jm1j3fcQ7kNvwGiZI-I&_nc_oc=AdoqngXm7_kRTccxJFMYxgiHbsU78Rc81hphEFX--Wl6qcRGyvxot_SEEac7qUZOxkxFGGoAAGBQYLhz86ViDOi6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQKAj1hB8cXO4PP4sh39ztVdRgVgbYeX3CJxI4TFog8fr033rg6YKwdAZTdEXpII4mVzaqWsil3KcA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQU8mMv-AWwFLipAB64q71e2utBzIhQb8KJlGpcWzwWbzg&oe=6B29B55E",
       "timestamp": "2026-11-24T21:00:06+0000",
       "diaSemana": 2,
       "hora": 18,
@@ -874,17 +896,17 @@
       "comentarios": 1,
       "salvos": 4,
       "compartilhamentos": 6,
-      "alcance": 3329,
+      "alcance": 3334,
       "interacoes": 176,
-      "visualizacoes": 5153,
-      "engajamento": 5.29
+      "visualizacoes": 5156,
+      "engajamento": 5.28
     },
     {
       "id": "17981777511129198",
       "formato": "Reel",
       "legenda": "Hábitos 10/10 pra você se tornar uma compradora esperta nessa Black Friday.  Desconfiar de preço bom demais. Celular de 6 mil por 2 mil reais geralmente não costuma ser promoção e sim golpe!\n\nNão clicar em link que chegou por e-mail ou SMS. Abre o proprio aplicativo ou digita a r",
       "permalink": "https://www.instagram.com/reel/DgGS-RYOdlu/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/922418051_1714028733666768_2136755512062632381_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ZXgBfWEtDPYQ7kNvwHCz1UR&_nc_oc=Adolze4bVeG3WfwdqV0ccLSokug9HaHuJu4XOHvtok6gm84BDdg_-TZgClfzD0lY3z2TonAqQKeozOjA6FojMI4N&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJhA6HWDC4m7PzhrW8BkiXhdZL8_vKRd6yixDGSDa8EAllbe4OjERxx64JELgf6aRZIQotluFVmIw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQV49o0FDneoraXdCT15Ut8dcPVx4B4SKVStygTcPPfmfg&oe=6B286DCC",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/922418051_1714028733666768_2136755512062632381_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=nyvgFHcWLAMQ7kNvwFEEZYG&_nc_oc=AdqjPdXz2lvuKZkezEckZFtkOKxtF5LBvLMsw4Ifk_zW8qt9-K8JbxF7QNCTruXo1FptBWsGSftWQ93fcUde7yoa&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQKtRcQD6o8b-m6rMFjRgMWHoUE6OS3bW2SlSs2bUZd8RSU_EjJ6SqECxye_jCwPDOJnpGmwxpWYsA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXEUfS8W4ytP4AdiDYZcuCEU4QDm9U6P82Np8IFyw8FSg&oe=6B29BF4C",
       "timestamp": "2026-11-23T21:00:05+0000",
       "diaSemana": 1,
       "hora": 18,
@@ -894,7 +916,7 @@
       "compartilhamentos": 1,
       "alcance": 674,
       "interacoes": 26,
-      "visualizacoes": 848,
+      "visualizacoes": 850,
       "engajamento": 3.86
     },
     {
@@ -902,7 +924,7 @@
       "formato": "Reel",
       "legenda": "Acabou o sufoco de ter que perguntar antes… 😅😅 \n\n#advocacia #paccolaepelegrini #vr",
       "permalink": "https://www.instagram.com/reel/DgAnKhEhOlp/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/916303084_1441556081515451_4269900499096277936_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=BvyprlvVwt8Q7kNvwEt35aN&_nc_oc=AdpZkC-gkG9DIR-4iWRSWWF2klCwRx0RwkLybKvaK6XMU4ixxDPz8gSHgH8NP5HLapxfeAJmHHdruX6yFCrJflsS&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQL7ikREu_PJTwVzFomTFKnxilVTx3wOWMbPo_xy-gm9H3cJn-GqOFWmoUaUMJLXAUv-VRROwwYAEw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVGQO9BOYWgA-cZlIZaWTqkZX_IWiGlaLcQV4b4th1IdQ&oe=6B288169",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/916303084_1441556081515451_4269900499096277936_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=BvyprlvVwt8Q7kNvwEGAT70&_nc_oc=AdrGhqRFgs0rzimfbJCvsNP2-Wownax3E07sXfYSBrSiAtRK_E41S7dQ1dOua1krdUSBv4ZvzHL-92GdGH8pZbj4&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJYFdG2BzpYepduP4B0_T1ehn-xTDwLd4k5NtfTqp-EIVT9JksZT_0t6HGE3ky_FMZAxa-KXVRt1g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQX-8EMOLN97vtJ2RBJTNOJPOnzNzvp9jPl-PCD6DPK8vQ&oe=6B29D2E9",
       "timestamp": "2026-11-21T16:02:15+0000",
       "diaSemana": 6,
       "hora": 13,
@@ -912,7 +934,7 @@
       "compartilhamentos": 10,
       "alcance": 3314,
       "interacoes": 158,
-      "visualizacoes": 5580,
+      "visualizacoes": 5583,
       "engajamento": 4.77
     },
     {
@@ -920,7 +942,7 @@
       "formato": "Reel",
       "legenda": "O feirão vale a pena quando você está quitando à vista sua dívida ou, se for parcelar a parcela precisa caber no mês sem você deixar de pagar aluguel, luz e mercado. Porque se você atrasar o acordo, pode perder o desconto, e a dívida volta inteira.\n\nVale a pena quando a dívida é ",
       "permalink": "https://www.instagram.com/reel/Df7_y9fupSp/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/910708711_1111705951701158_7260059688529323411_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=7YVpPgek7cQQ7kNvwFQ41yI&_nc_oc=AdpIB9pppzzgJNLMulkFGINRCk4TSsDD7LZYxygmrJdC6piDQMe8wJG-VOOckOOA8gUfDy0nMTrzsAtBMF_j5t_z&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQKayEQXpnsqi7wPxfDA4z2eu4NF3x-CQd4fnxs5x9w_aoOxTQ4zRxggjVzILpRNbAjLFvGGwfN5fQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVURMO2wygQnAj7azTgF_M9McT_kzZD-170mmMn9zEIcQ&oe=6B28872F",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/910708711_1111705951701158_7260059688529323411_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=7YVpPgek7cQQ7kNvwG4Bp9A&_nc_oc=AdpX0V3m0vLppbX12Y50oU2awgVu654chBUR97mKEnh_e-JNuGYhs9uQ0P_pMzlLl8SE0bFzBD9LoksGHwAzQoql&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQIwPsUMr9ll5FEBM-WSZtn9UsI2zEnmJadIL2uvxh7gLGYDF07wA0Z5O_k6bBuL8Zm-WYjXY64d4g&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQW8kxGOl4ZkH9zXXhhKFk701xhbbHTD_1fXo9S93VZqyw&oe=6B29D8AF",
       "timestamp": "2026-11-19T21:00:05+0000",
       "diaSemana": 4,
       "hora": 18,
@@ -928,17 +950,17 @@
       "comentarios": 0,
       "salvos": 1,
       "compartilhamentos": 1,
-      "alcance": 576,
+      "alcance": 577,
       "interacoes": 32,
-      "visualizacoes": 695,
-      "engajamento": 5.56
+      "visualizacoes": 696,
+      "engajamento": 5.55
     },
     {
       "id": "17992553897871450",
       "formato": "Reel",
       "legenda": "Black Friday ou Black Fraude?  Desconto de verdade se descobre antes, não no dia. Liga o alerta de preço, olha o histórico e tira print do preço de hoje. Se a loja subir o preço pra depois “baixar”, você vai ter a prova . Salva e liga seus alertas hoje, porque a Black Friday é di",
       "permalink": "https://www.instagram.com/reel/Df5aikRhfgS/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/914761168_18245525632316302_4399451098930486649_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=It7owChg4IgQ7kNvwGPmL0m&_nc_oc=AdrwwvBoBnKro6qJVL5ZlH7WCz8pxg8B93sN4PtpEsX-PFqQftyLWd_JnpPSDJdBbEkIkViFcFMCdiug4oGqekcb&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQIl4_x9ORBoNFnHc380jGdvh7n0PnDr1H1jMeRst0xV_NaK2rxqkO7yfppglBK5v4GQG9Z-PrbUhw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWP2t-rDJb_BjwFkboxH5cfaVW_x7yUbLB4tveOcMvMbw&oe=6B288392",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/914761168_18245525632316302_4399451098930486649_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=It7owChg4IgQ7kNvwFsTrg5&_nc_oc=Adp31x89A_jyHC2Ld6HJYsRq1tvvXoJf3Ne3wk7-lEhZFTXagU1Uc6LX0oWsYjTob1R-OY31YdAacTkrQsuFbJI8&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQIy7RaN6grommfYAA0PY-Cudxpt7tlE7_AG_NRs9SzP2EZr7UuqzWALdJmmvxOY6oyqCZ5sizpK6A&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWDxQtaWNkiYTP24hCLuyvS6gUuDROQkjQzYmQ-_5OXdg&oe=6B29D512",
       "timestamp": "2026-11-18T20:57:19+0000",
       "diaSemana": 3,
       "hora": 17,
@@ -946,35 +968,35 @@
       "comentarios": 2,
       "salvos": 6,
       "compartilhamentos": 5,
-      "alcance": 2796,
+      "alcance": 2800,
       "interacoes": 133,
-      "visualizacoes": 3281,
-      "engajamento": 4.76
+      "visualizacoes": 3284,
+      "engajamento": 4.75
     },
     {
       "id": "18100394660424992",
       "formato": "Reel",
       "legenda": "Sempre tem uma 🤣 \n\n#advocacia #direitotrabalhista #escala6x1",
       "permalink": "https://www.instagram.com/reel/Df22iXDhZdk/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/910869298_18245441401316302_4523119155564654153_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gzKR05WwyRwQ7kNvwFt2qF9&_nc_oc=Adpb-d4dkr5xU55uUKajz6RAfpDCSAXGnzvFEtHSJt0DNTYhL9iUzHIx6SmAaMWEx3dZ_ppqTi6rG1JDxcC1Jss7&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQL5JzW-98HJbKPYlEzKPos19VznhzxxQWTuG1rlqNVB4BCdaSQyfQF-zsWiEEMnMEZZ2bQqUxgYPg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUZIzL7c35P7PZZCd6NhM0KSZCx-TZ1FItqmz_go8k-aw&oe=6B285D3C",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/910869298_18245441401316302_4523119155564654153_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gzKR05WwyRwQ7kNvwFyJc8R&_nc_oc=AdrU4YsyCZdK39m19GLvKveEk16v1hJrHazuY6oUGiWAGF0KlCf3PO1dMV4DKJjGIcIE_bfTTY2odS0IIC9ARJfk&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQL_R64d9xIC4Az8tZIU0MBtpAbjk8QyfxTy3yCLeHEJyaQgDOD7xcoYnoO_PuzguTebfjDN7i2jTA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXchYLHYi2hmUNTahP0wQJ-hdQWjYRVCCBPVJp4aRjT2A&oe=6B29AEBC",
       "timestamp": "2026-11-17T21:09:19+0000",
       "diaSemana": 2,
       "hora": 18,
-      "likes": 45314,
-      "comentarios": 162,
-      "salvos": 1365,
-      "compartilhamentos": 2747,
-      "alcance": 287551,
-      "interacoes": 50281,
-      "visualizacoes": 369269,
-      "engajamento": 17.49
+      "likes": 46534,
+      "comentarios": 167,
+      "salvos": 1409,
+      "compartilhamentos": 2835,
+      "alcance": 296266,
+      "interacoes": 51655,
+      "visualizacoes": 378183,
+      "engajamento": 17.44
     },
     {
       "id": "17905511868375881",
       "formato": "Carrossel",
       "legenda": "Ser um pouco egoísta às vezes faz bem! 😜 \n\n#paccolaepelegrini #advocacia #glowup #2027",
       "permalink": "https://www.instagram.com/p/Df0RYINmUg3/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/907794667_18245316352316302_3090364765190726129_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=o6Wka7z2ZFYQ7kNvwHbmv5x&_nc_oc=AdrfsDQzUZCBjP7JTAoRs599DwQqAap46wvR9qz2wVworjRnl3v2jG-OTP-jsdSiZyGWfSSIpcKqJWfs2bEAuzvv&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQV62ZWzMTqXCqcyLSClnIn2-4xcvCqHGMlx6uZrDbqaPw&oe=6B285433",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/907794667_18245316352316302_3090364765190726129_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dfH0hJoMXnMQ7kNvwHJYFpW&_nc_oc=AdrwtZN413te_-VGZ8grMs81_6PAN28568daVBKjl0-kCuXjkHJTLOvz9k2N3ZIMp0mT03o8zjQRivt1rzMq5t7x&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVOkp4nkKtnqkiim1BsKMoCp4V3TfRtaHPekMnTUO3HaQ&oe=6B29A5B3",
       "timestamp": "2026-11-16T21:00:01+0000",
       "diaSemana": 1,
       "hora": 18,
@@ -992,7 +1014,7 @@
       "formato": "Reel",
       "legenda": "tem dia que não é fácil 🥲 \n#advocacia #paccolaepelegrini #foryoupage",
       "permalink": "https://www.instagram.com/reel/Dfr5yFOOJCA/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/900712601_18244896838316302_6081297239274200216_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=l6JT6g5IdEcQ7kNvwGotpvh&_nc_oc=Adp5QBXW6c7XvqJTRHKKANvwF_qmUl-aDWNVcB8R5Y52mUTz7459BQT58cqvv3B7x3WX9fc1eQeebFmveN2DEMsv&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQK-YYZyP145upgWJMFsraDOCKy-ax5kt6zAEpuqsKPJ6kKTaeRdl9Nh1yJkheWBh8DKtROo5AIO6w&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXeFG6Nc5D61WRVC0Q2cSemhL9fizzJAN23sBRU8LxbjA&oe=6B28840D",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/900712601_18244896838316302_6081297239274200216_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=l6JT6g5IdEcQ7kNvwEgGYM7&_nc_oc=Adp1iUHes_vMTeWg7kLXl8F-v_6SV6Q2Btdt9IYmX3NJTOoNOF8XL361TGLutrNe4GNXRZYtWkdtLGu8oYUo_uIA&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQLSS-Wesf9gqhcdU-hnI2_waW4v_AcYz90o2ueiYba9yhSIQzC9rQqJRjzFMN8CWC9o9r1hM9ZHbA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXNDD30AV138t1xow9Jl5S1SoBDnE4KsYgEMjPMEKJczA&oe=6B29D58D",
       "timestamp": "2026-11-13T15:00:57+0000",
       "diaSemana": 5,
       "hora": 12,
@@ -1002,7 +1024,7 @@
       "compartilhamentos": 23,
       "alcance": 4417,
       "interacoes": 330,
-      "visualizacoes": 5670,
+      "visualizacoes": 5674,
       "engajamento": 7.47
     },
     {
@@ -1010,7 +1032,7 @@
       "formato": "Reel",
       "legenda": "“Quero limpar meu nome, mas...” Para de esperar o momento perfeito. Os meses de novembro e dezembro são os melhores meses do ano para conseguir quitar suas dívidas com o maior desconto disponível! Todo anos tem feirão e você pode conseguir resolver tudo por um valor muito menor d",
       "permalink": "https://www.instagram.com/reel/Dfp_EfchGvi/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/900172485_1849917139773449_8955854721842970762_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Q45Fi8c1sr8Q7kNvwECaTUh&_nc_oc=Adon4EDbeIrz3rrHZNi2qWxCEkN9yBsnb6idct2v_j--DVv5Kkl0pDTz4jxWjLgPrvjWaM8zqkfy7ga3UzkN06eJ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQLKmtRBExkh47ggA3PUxv4XyMZZLeDELFoPudV6y8kO9zNd7OwfjC9whjtOYjUy2HLIiW3wYnzcCQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWdIJrtYXY7jeAL0vgPDRsRBfnKC68vzcuRezsExa49xA&oe=6B288321",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/900172485_1849917139773449_8955854721842970762_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Q45Fi8c1sr8Q7kNvwG0peCr&_nc_oc=Ado9j4cBTQoLXwGRcP_nlo2Y2jKjqHcDhLW_OPfIJxQcxYHb2bDDfq7GY13OIF6hrwaAWIThBh2kZx6obijY4vD_&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQI2dyV7Z49bFDi4gWf7U0jBm8QoGaJJWo1VWshppcH8WEcnwO0gzP7KwshkS2B5YOONoWfjZvXxuQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWbtdvU_tpJtJIkFwd7aCS3ETO4O4NlKr-tSBDia0ajQw&oe=6B29D4A1",
       "timestamp": "2026-11-12T21:09:14+0000",
       "diaSemana": 4,
       "hora": 18,
@@ -1020,7 +1042,7 @@
       "compartilhamentos": 2,
       "alcance": 603,
       "interacoes": 26,
-      "visualizacoes": 805,
+      "visualizacoes": 806,
       "engajamento": 4.31
     },
     {
@@ -1028,7 +1050,7 @@
       "formato": "Reel",
       "legenda": "Pagou o advogado e ele sumiu, bloqueou ou parou de responder? Isso pode dar um problema jurídico, pra ele! Abandonar a causa é infração ética: dá pra reclamar na OAB, pedir o dinheiro de volta e, se você perdeu um prazo por causa disso, até pedir indenização. Guarda os prints e o",
       "permalink": "https://www.instagram.com/reel/Dfm23rxh-Mc/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/899332042_1093977673453515_272340398723346021_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=F1rcv69drAUQ7kNvwHcbP4J&_nc_oc=Adqes-wn6r8VDjo0Q3MiNzqX7gaX2JZTLP3O8y9SzMGXGfz74IlzH_j-ZKmd85rT_6q7aevPr2rCzehO-Nh4W-E_&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQKx3xlih4BtmJP48Jo5evj4V24GhGLb_4M64s2dxxl_CRZvocDNu1A4GJ3TdjJtTP9MkEeG7Fmk_w&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUgAulctzG5f6M0HCrvWVTgVDXPdx9017m6bRmhIsJ7_w&oe=6B28636D",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/899332042_1093977673453515_272340398723346021_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fZ8jpvnsF0sQ7kNvwE5Thtl&_nc_oc=AdolXds1CLKfPYDIJmeqRaTe6i4tdqGW_KhrqCc0aHv-ljaSD8Fi0M0EFpm7SVh3F-JPdRrynmQIVE91kURdi7R1&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQKDjXKvZEVgvIKSEDUVJcSClR4vwt_nWEvnRIsXi1E3vNn6xkJxd2nuAfWwGY0kpVG6bE8yTXL1qw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVjuwmzhd6bhNDmJOC8UNiISmV9kzditxBwv2arJQ1jbA&oe=6B29B4ED",
       "timestamp": "2026-11-11T15:59:21+0000",
       "diaSemana": 3,
       "hora": 12,
@@ -1036,17 +1058,17 @@
       "comentarios": 7,
       "salvos": 5,
       "compartilhamentos": 4,
-      "alcance": 906,
+      "alcance": 907,
       "interacoes": 58,
-      "visualizacoes": 1224,
-      "engajamento": 6.4
+      "visualizacoes": 1229,
+      "engajamento": 6.39
     },
     {
       "id": "18028884380871290",
       "formato": "Reel",
       "legenda": "Hoje, quem trabalha de segunda a sexta, 44 horas semanais, faz mais ou menos 8 horas e 48 minutos por dia. A partir do dia 16 de dezembro, a jornada máxima cai pra 42 horas semanais. Ou seja, são duas horas a menos por semana, uns 24 minutinhos a menos por dia.\n\nJá folga sábado e",
       "permalink": "https://www.instagram.com/reel/DfkwRTLhn2W/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/900102819_4572656816336654_7647716819749289985_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=BuPzzFIaR1IQ7kNvwFxJ98S&_nc_oc=AdqUXUSxdJNVrOvtV0V7UZUTiT3VPfQ9mePq-r3A5W68-X4Bz661azb5AtBb1A0BZjs5Rvo21zJVHxohx-TGay5N&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQIWWCeZFdsRisFTfJibM5ePCi9UTi4yCXm3XelUnXp-HJYSzIkDHmqoRCDuHKurdxmc9KhHYUuX5Q&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWByBviRhqqMugd-OQ0b33t33aN-AZPWDf9bC3OgjaiAg&oe=6B2867CF",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/900102819_4572656816336654_7647716819749289985_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=BuPzzFIaR1IQ7kNvwGeFR1k&_nc_oc=AdoXmRaCM-XIl_uYgt-X633pbAdkQx5pIUhpFDJVZcOHeFP-8KDW4QNbFhLrP5dAaKtQrjIgTEf_iymqbdqFuFlC&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQLR2rMSa7JXOyYeoCj9J2C8gmBH3u3WNCTBjniuTowu5ZdzEyDdFAXkDPtWX-hX0V7RN6VwIee1rg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVa1cJXoYJ5B-HWuU1ePwwUcO-Jkj7pt3lTML2WsDVSnQ&oe=6B29B94F",
       "timestamp": "2026-11-10T20:23:41+0000",
       "diaSemana": 2,
       "hora": 17,
@@ -1064,7 +1086,7 @@
       "formato": "Reel",
       "legenda": "Ter opinião política é direito seu, de qualquer lado, e uma demissão por isso pode ser considerada discriminatória. Mas lembre-se: opinião é diferente de ofensa. Salva e compartilha com quem precisa saber disso.\n\nSe aconteceu com você, guarda tudo: print de conversa, áudio, e-mai",
       "permalink": "https://www.instagram.com/reel/DfiR9lPB6BP/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/901093674_1025672840561517_6867273173236831889_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=auWCrA8xr-oQ7kNvwHxrnp8&_nc_oc=AdqdFbRCrZolzjDEJG2OxfGOJ327p6FZw4-H3tOSmHV2HrfKv6LHuPUaPmf9fA9xILG_ArZ3mdLvHaxNRsaJPs1u&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQLlIX5yDBNxDh1dVofid17fEn2lykDfTcTqdb-kY5Og4bUptF26YP-fI_CRHzh78M_lN7nflGPUDA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUGT5wqR4dPxyxNeft43Yny04X-TEC7e9Zi41dzV99Hww&oe=6B2882D8",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/901093674_1025672840561517_6867273173236831889_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=smfH0xk2MfgQ7kNvwFH2vbl&_nc_oc=AdoghXPBWOIsd7pQnmepCH2FZhR-vnik3iT6grqdG-h0U_rCEE9HV3dkCJDytWQGuQtFG1IKi9Lm2TfGTpQnw-rS&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQKanUN_oxNRRyheI1CLlOjPT2hXMO_XprP6QHJM2apuGRG_zeMMoffhqlOiA2kUdAO-DqVP49zKJA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVYTDSdOxZDmNewYS6WO429e5EQFIHF592z4VjOJMQvkw&oe=6B29D458",
       "timestamp": "2026-11-09T21:19:39+0000",
       "diaSemana": 1,
       "hora": 18,
@@ -1082,7 +1104,7 @@
       "formato": "Reel",
       "legenda": "Acabou a novela do “aqui só aceita tal vale” A partir deste sábado (07/11), se o restaurante ou o mercado aceita vale, a maquininha tem que passar todas as bandeiras. Mas atenção: o VR continua não valendo no mercado, tá? Manda pro colega que almoça com você todo dia!\n\nE se você ",
       "permalink": "https://www.instagram.com/reel/DfctSBqhqP3/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/892210090_1147850941023558_5791444462609352436_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HyMgVJlBtFkQ7kNvwHq9VSJ&_nc_oc=Ado6jkkoKsb062aAlHRzVIbRMijQMZpBQz7bd3OoVQL1v8DV_jlkwWuLSJFvtB72zygQVF2YEnZmoDTQk6ItlXs-&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJMIEgBTBaEg67wSenQdA_v9nHoHy4EVXVrYP6YEqkYXayDhxt-zFUGWIsG3zARskvl0h-d_O4_cQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUgvOZd8JFzYxz1A3VugSCKtqsxeo7LrecvcsQBu_tQ0w&oe=6B285A72",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/892210090_1147850941023558_5791444462609352436_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=PuyXP5TzEngQ7kNvwFUJHBC&_nc_oc=AdpxzLoWFhAg5bqT-JoaZMLvob4nDwz5I3-KOvXUHgqg3agIziUbCn0xRwpI9FawFGmm2hyfNAeLFaz9oUaX64gl&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQIXcj7TDnTQSXN2yDul4_I0CoTtAt3hTha6vZjJNBQ6kHH032zrEy6bvxsB3Tk2Lj3eg6qKoXV_1g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXWpR2HRol02EQXBAqtGSSE-JgRlVMmJsMFdfnmYkMb0g&oe=6B29ABF2",
       "timestamp": "2026-11-07T17:23:12+0000",
       "diaSemana": 6,
       "hora": 14,
@@ -1092,7 +1114,7 @@
       "compartilhamentos": 24,
       "alcance": 3041,
       "interacoes": 208,
-      "visualizacoes": 3527,
+      "visualizacoes": 3531,
       "engajamento": 6.84
     },
     {
@@ -1100,7 +1122,7 @@
       "formato": "Carrossel",
       "legenda": "Verdades que a maioria dos advogados gostaria que você soubesse. \n\n#paccolaepelegrini #possopesaroclima #advocacia",
       "permalink": "https://www.instagram.com/p/DfaAuqbkZ8Y/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/891043231_18244099729316302_8248468479103939240_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nGNe0Q-CtkYQ7kNvwHSe2eP&_nc_oc=Adr9kNrcX_789IXUI3kcDOeMl37LTp3w-gu28VTHc7KiZwIb-hBdvdqEGGSzITV4QAY4k-RClKjfLYxEaoIq_II1&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUZslDM7ysv1Wqavpl0q4SCagRmAYjeyCjKfjKihrCxjw&oe=6B285415",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/891043231_18244099729316302_8248468479103939240_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nGNe0Q-CtkYQ7kNvwFhtBhl&_nc_oc=Adr0iOG-D0I4VqtGrWwFDXt7ZObUL-AUiVfstJ1RVUSckaxcT5PAxQT8Qs1Q9NDwntfQ2ycc-mPTbg_zB9cbaIbc&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWbi1w1wNhAx8vDKZ2Wj9uHmsWYFEQ6ApROG60v6IPl4g&oe=6B29A595",
       "timestamp": "2026-11-06T16:14:32+0000",
       "diaSemana": 5,
       "hora": 13,
@@ -1118,7 +1140,7 @@
       "formato": "Reel",
       "legenda": "Promessas de ganhos muito acima da média podem esconder golpes milionários!\n\nDesconfie de lucros irreais e cobranças extras para liberar saques. Caiu em uma fraude? Procure orientação jurídica especializada.\n\n#golpedoinvestimento #direitobancario #segurancafinanceira",
       "permalink": "https://www.instagram.com/reel/DfX4eQEhjf4/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/916053483_18245544064316302_190646031916717435_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Liputs6ejHMQ7kNvwE7PST8&_nc_oc=AdpxZEqM1T0uPVEFU8QR_LoFYTH0taFT5XMqXfFa6p8szYAeRuzblVRTLLWRfZ_dP-JXJqjI1_4hYEmRBiWh5aEz&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJ1u1ZROZxwhWQofkxWehWxblCVzv3hFX5Bz1slIPGdfODbG9Wt1u6-o-vk2PqErwJC0oA3JdFhxg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQV9pNlOKqsNUyQ22Pgmhsjqfy3ZOR1U0nE51Cs5G6vKFA&oe=6B28654D",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/916053483_18245544064316302_190646031916717435_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=UVEG6xfj63AQ7kNvwEgpF14&_nc_oc=Adp3p08Hald2MpFWVaLeC6kmHnj2Eqs3WusnIrPmjEq4SzCey_Fmk07KK8HWlZmYQRMPU_FBQcfQhwEJffpw_MOB&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJDQ2XRV_jDSUCeOPS9h8Al70bEdAa0xbeQxnrMSh9eH9Y-LmPOfT3KnwF_MUb5v3yP-XOaAFz1lQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVYP7KBxpzfebm0V1O68tIpOAaS3J4qDoj0ZrTEO6Ih7Q&oe=6B29B6CD",
       "timestamp": "2026-11-05T20:25:30+0000",
       "diaSemana": 4,
       "hora": 17,
@@ -1128,7 +1150,7 @@
       "compartilhamentos": 8,
       "alcance": 1078,
       "interacoes": 34,
-      "visualizacoes": 1355,
+      "visualizacoes": 1356,
       "engajamento": 3.15
     },
     {
@@ -1136,7 +1158,7 @@
       "formato": "Reel",
       "legenda": "Quer saber como reconhecer uma dívida prescrita? Assiste esse vídeo até o final. \n\n#advocacia #paccolaepelegrini #direitobancário",
       "permalink": "https://www.instagram.com/reel/DfS1_ydhrez/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/912663790_18245544367316302_7304065146222569510_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6TKcx-ZSZUYQ7kNvwH0H0N5&_nc_oc=AdpPku2PnFnMeP7_CLBmw3dTTEjq3duX56RZPB--quwuVi6YaiA0Lv_tKhLFkzC9SgnfZGiehkYRRFOZ8ngp7tvD&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQKPS578ILKwBb_eoWCgB5PW3VbYspy1-mUZPdI3NmGPZZchgKLHmBn1S0wvHIiOFbCzxaFk0-qldw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWos4DPpjY3duaP_yI3FFrvvS4MmdR9OkMirFTLuXQcPw&oe=6B28793B",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/912663790_18245544367316302_7304065146222569510_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6TKcx-ZSZUYQ7kNvwHBnGEC&_nc_oc=AdqNFlSCTlLblTXbVyKEaWGteypzaVm_b9Xm5q-9vstLKX9jZgoyeSR64VNk9M6AUs8DvDUJG81uEY9haDL9mSkN&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJjeJtd_JPvDFBAAkTwBktyXJ7hoBIZph-2OqEnSzlY3xYQ6MIGFCHlxdPUrcovE48wNuW28nBbMQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXjGPuamuCeeejDubB5pPuycnAFsqLryfZOa7ieBm3KwA&oe=6B29CABB",
       "timestamp": "2026-11-03T21:26:52+0000",
       "diaSemana": 2,
       "hora": 18,
@@ -1144,9 +1166,9 @@
       "comentarios": 0,
       "salvos": 0,
       "compartilhamentos": 1,
-      "alcance": 689,
+      "alcance": 690,
       "interacoes": 30,
-      "visualizacoes": 827,
+      "visualizacoes": 828,
       "engajamento": 4.35
     },
     {
@@ -1154,7 +1176,7 @@
       "formato": "Reel",
       "legenda": "Sua marca é única. Mas só o registro garante a proteção do seu nome e da sua identidade no mercado! \n\n#advocacia #paccolaepelegrini #registrodemarca",
       "permalink": "https://www.instagram.com/reel/DfP_ppCBjM5/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/883254107_18243681865316302_3764561212338239668_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mZUcJEaZjVUQ7kNvwHxpFqp&_nc_oc=AdrUWu7UGEr_1h5UcOLPL0ZudePizQod9K1yVgfIZe3X8oSW4IYNzlIoU3m2FO9CbZSuXPpLnwFqS6xzspg1o8V7&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQL4p3y8sy63E2RBw6mrz7-mMICqLVw0nNJ7vJdguUYeQD6ZrhvOr1tLza7jFaxYqaVTcYVhc2vFgA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWiF-eHzO9Fx4o8VQPjOPtEG2wbGUOtzeg52Hm0YVapJw&oe=6B2884D0",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/883254107_18243681865316302_3764561212338239668_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mZUcJEaZjVUQ7kNvwFSm2IK&_nc_oc=AdqczlWFcQiE52CTKmrJp2k45FoBjhwByYHTLvsgzQO0jSGm9syY7-1IybDpVoepxjsmqOm3xrDScW5AwfqhKs86&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQIZ9F2yIPwibFTNQB-Vgb3DlNXjuuZ3jeSdxsLtlhbmNyjxWfO2Ze9SQu38HKVzSZV2eXvVVwVUoQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUhGdQJD87gHzgh7l0EPuKLzChi9Cz6vm77M2W4nYvrCQ&oe=6B29D650",
       "timestamp": "2026-11-02T18:54:04+0000",
       "diaSemana": 1,
       "hora": 15,
@@ -1162,17 +1184,17 @@
       "comentarios": 0,
       "salvos": 2,
       "compartilhamentos": 4,
-      "alcance": 814,
+      "alcance": 816,
       "interacoes": 34,
-      "visualizacoes": 1038,
-      "engajamento": 4.18
+      "visualizacoes": 1039,
+      "engajamento": 4.17
     },
     {
       "id": "17975132703159620",
       "formato": "Reel",
       "legenda": "Finalizamos nossa primeira vez no G4 Valley 🚀\n\nSempre buscando inovações, qualidade e eficiência para nosso escritório. Nossa prioridade é, sempre, trazer o melhor para nossos clientes! 💻🦾🤓",
       "permalink": "https://www.instagram.com/reel/DfLGoL4hqDU/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/884829109_958600280269938_5794660354373536335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=f_BQdMRpEf8Q7kNvwERJR4L&_nc_oc=AdqgRvceARpTFVzubBIpkbl2epovfo4cXUWFr-5nv3KzHyUAWd7X62XrdldpuSQl981yDftZh8okrFp-uuNtra7c&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQIoUqMUv2l5BT4mB2QdLGrXPwJKNrxwinW8bce1kRUR_jFr7ynq4LW5GTEViugis4835x7J48PAYg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVcbhOmBy_m6Kn20AKBMGxxw2XLBRL7S4CwE4-s08F18Q&oe=6B2870D2",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/884829109_958600280269938_5794660354373536335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=TSpO7h7SQAYQ7kNvwE0tXzi&_nc_oc=AdpAmH1b9taFddzL-sSgpg6CHBef66bbKSgCynV0jwHQAcUEHcyGFo3pSDz0CGEv_6UgHD05vau6fv2cnxkkJtdq&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQIbkfClmCVEcm9n20NZrM-GaRDgABzYXqGfbQUiRH7_Am2ee0SqwLnsSWV04Lc1VnQWTvrGatAZSw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVBGHbtrO5wgXSeHpJNSeUyt00k7hfb5zvSJl6CF-TAQQ&oe=6B29C252",
       "timestamp": "2026-10-31T21:21:18+0000",
       "diaSemana": 6,
       "hora": 18,
@@ -1180,17 +1202,17 @@
       "comentarios": 7,
       "salvos": 3,
       "compartilhamentos": 3,
-      "alcance": 1187,
+      "alcance": 1191,
       "interacoes": 63,
-      "visualizacoes": 1732,
-      "engajamento": 5.31
+      "visualizacoes": 1735,
+      "engajamento": 5.29
     },
     {
       "id": "18413663764088723",
       "formato": "Reel",
       "legenda": "Tem que agendar horário até pra isso… \n\n#paccolaepelegrini #diadasbruxas #halloween",
       "permalink": "https://www.instagram.com/reel/DfKba3txgrc/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/876310527_18243407812316302_4277157438460646227_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=59jTg-dXOoUQ7kNvwGGSQGB&_nc_oc=AdrvPdhX6R1aAKWxvC7s9ksSoevUsnqVxt6kORLzzWalClnyuEqGhxh3Mm_xGDRGFmBNB-cMAvnpNT2BCLsMVHLz&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQItat9LoDn9-1qS7rW8hzjI3EmkxK_8m-WVqe77R4dQo8ixmIi2xYh6-b8i5MitvYbaoRr0EcI8xQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUQjHtuWoCWTMwu5ygYen7BdlIFUkwagJhcDEpA-_b86g&oe=6B2873C8",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/876310527_18243407812316302_4277157438460646227_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=59jTg-dXOoUQ7kNvwEdVM6s&_nc_oc=AdrQh10HOiJk1Z10XQGK9wUOeHrpW7eLZ9cA-F1Lit7kZD9Yfcqkc89fTcVLqZHo6pby-KIoqbFcVeqR4kdcnwfX&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQK5wKM_gQYa7CBpRwsEp1fdWF13wn1YWIOfKE4w41tgBIq7BEHkG3z8AOT-3adB1N5z5JWacpXhsA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVxBzMVOao2ro5LpOnste5Uo88JGQdhQ2HvqCUs72A9sw&oe=6B29C548",
       "timestamp": "2026-10-31T15:01:36+0000",
       "diaSemana": 6,
       "hora": 12,
@@ -1208,7 +1230,7 @@
       "formato": "Reel",
       "legenda": "Ação revisional pode ajudar a conseguir descontos na quitação do veículo! \nTudo depende do contrato e de uma boa estratégia de negociação.\n\n#direitobancario #financiamentoveicular",
       "permalink": "https://www.instagram.com/reel/DfIWtNdBD-8/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/864073674_18243317095316302_8634256344865851032_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=u07SLN4bSI4Q7kNvwEQElLS&_nc_oc=AdrEmM_c1CJ0kOOKw8lh3M1GqtRnks2C0p4vEOZEcepwDvdtCCky1i1GmpFjKBaz2ymfcm4n_W313QMtAHC_Vrc9&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQL_M-vd0s_0sad3RwW95un9ZDHbofDnDVVrEyaEnxrmAjQNhLBP3LMdwvy2wHAIMTtCNMMCVie09w&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUIjGCLTESKrL8ZcvXuU6VFavW9w5kLcceOfRakpoAz9w&oe=6B2886BB",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/864073674_18243317095316302_8634256344865851032_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=u07SLN4bSI4Q7kNvwEDsInK&_nc_oc=AdrcGRFsOlC4B5rYpn0xiSl88ryRZxJQIGxrgPtL94C6eMV6jswfJxvexjNGaSbkqmc_G6Q0iiYbAlzGy2QtDbHQ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJ49zxOX0s18OdXaWYWEkeVQCrXG7cYjfjffWXgMeilWbjL3wUKUluyLqk6joXkArPFmzlp2UnT3g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWCVk3Av7oITZh5GBxcEjcBQvvdEEZO2uWkv_lFo3QKbQ&oe=6B29D83B",
       "timestamp": "2026-10-30T19:41:18+0000",
       "diaSemana": 5,
       "hora": 16,
@@ -1216,17 +1238,17 @@
       "comentarios": 0,
       "salvos": 3,
       "compartilhamentos": 2,
-      "alcance": 730,
+      "alcance": 731,
       "interacoes": 27,
-      "visualizacoes": 901,
-      "engajamento": 3.7
+      "visualizacoes": 902,
+      "engajamento": 3.69
     },
     {
       "id": "17944594206091647",
       "formato": "Reel",
       "legenda": "Imagina juntar dinheiro pra comprar seu primeiro carro e perder tudo em um golpe… Infelizmente, sites falsos de leilão estão enganando muita gente. Desconfie de preços muito baixos e confira tudo antes de pagar!\n\n#golpedoleilão #alertadegolpe #paccolaepelegrini",
       "permalink": "https://www.instagram.com/reel/DfF2EKLBoFz/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/871080562_18243212650316302_2636169895930941290_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=erzoZ-0mW9oQ7kNvwG01KNW&_nc_oc=AdpPI3_rfXd4j1fhqai-L_uEQ2r2Nxi5jpbTg1iaznupmVfyEmte0XZnHRpjKQYaEGgQ5Mk5upAYfLKfKyL1JU-U&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQI_g5nh5LECECVV2LAhyVrNYYEHohsvmCO6ji5bkhrtnCHQNT5sSAI8U6ZPjqCTQiXb5POmRsgb7Q&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUnM4AlvtBGoZAw4FQ1V6jkvPlxF0vBTRLtz7YR9nTNjg&oe=6B285F47",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/871080562_18243212650316302_2636169895930941290_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xO-GjM9VoWIQ7kNvwHqnS76&_nc_oc=AdqTWZytixLoS-350mipIBASPeYt8-mNBWseAInHkQq_7iD92h-PcTSSnvCYDtIVSspC840NDjUGWguFCzptp1bD&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJ_ZKtwgmdyJH1oa5brVQwG4m2bDgd4yB6KsCsewvVbhtzBEqVujnmPKfyplSkvtF_1FgYsbHet3Q&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWOem-CVYjCMnWBeQ9CnWUuyy0nKffKMTzmzQRoR3BLnQ&oe=6B29B0C7",
       "timestamp": "2026-10-29T20:18:42+0000",
       "diaSemana": 4,
       "hora": 17,
@@ -1244,7 +1266,7 @@
       "formato": "Reel",
       "legenda": "Então, se você é servidor público, ganha mais que 5 mil por mês, está com mais de 50% da sua renda comprometida, talvez seja a hora de entender se o seu caso se enquadra na Lei do Superendividamento. \n\n#advocacia #direitobancário #superendividamento",
       "permalink": "https://www.instagram.com/reel/DfDPPPshM8h/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/866551129_18243057868316302_1636502105807774166_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Zl-UdjqUxTIQ7kNvwGLXlV3&_nc_oc=Adp3tnP0DYWh_aZbysUVlWJEz8l5YJ3XvrtrA9J8r-eM780v_kSL5ISxYsIGRDgxhvnMP4Cte8G_qguLO0tXxX_J&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQK_Hg00Ei9FQ6PXa4R-vMkknUQkIeiDNWaT1PVgLkRqmXcGswFmx42r0X52vbClk2ZYlmbuw9BUmg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQU9yrKnSzkksKTYFZFVRapR7NYqOTJpsjHwL6HRfqL9gA&oe=6B28777D",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/866551129_18243057868316302_1636502105807774166_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Zl-UdjqUxTIQ7kNvwEJgVlE&_nc_oc=Adooexm2CAKi8ymsotZIYM6paGQVKD_qzDmg6AYuqWuApCy-IiM1HGzK1lSLZNI-9-yfWI_N4MD64ngWvv3NuiJ_&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJ9fNUC8HTac-EC7SbQBnzCVQMY6gdFcgOdinmKBvemFERqeU9QBfPNOuieNqm14DoUbmYo-FOBDQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWt4Y-Ag3vhdNUBk6jUhYpi_J499wE5gzTGsUbuVUVE3w&oe=6B29C8FD",
       "timestamp": "2026-10-28T20:02:11+0000",
       "diaSemana": 3,
       "hora": 17,
@@ -1262,7 +1284,7 @@
       "formato": "Reel",
       "legenda": "Seu financiamento imobiliário pode esconder cobranças indevidas. Revise seu contrato e conheça seus direitos!\n\n#advocacia #paccolaepelegrini #financiamento",
       "permalink": "https://www.instagram.com/reel/DfAxR2ehMvu/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/867761712_18242913823316302_6304147328998299847_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=AvwZLDmFGmIQ7kNvwHaA-9-&_nc_oc=Adqfg3hFEG81XUFJYuU5MiSwHYurLfzvsnGH3wcF94mk9Cu455Gm6x04ZP5jfhsU7ur-DEn94aab_R2RecSoQbAu&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJnf95muySF_i54QV-QeeN8rmpdXUjMroo2XOO1A_KN9VnSg4SZTuQQBZeheu1k3raKsFdV2SoQdQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVhGs-44qTOP4TsKyEHP4CjS-rk5fVSdWEL3gQPAeSMBQ&oe=6B285B41",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/867761712_18242913823316302_6304147328998299847_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=AvwZLDmFGmIQ7kNvwGa9OxW&_nc_oc=AdpjyV7LSv30wVuroKPKq-H1Od3dEcYVHddJzCn45o1JXJcJ-sRK1yugbNIBMrDcZ8I5nazrwAB_ZJri_RzgruI1&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQK2n0ZnEuJ-ACtIfDM9wIOcURQxftYcquWytQstrmmJrs-KaFgqj2CRm_ja3lvtuTGTRnMU56ZMtg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUL3iTTC9BXQA7XJ6qI0XrpEiEaTPVrc0X8_JNpPUlj1w&oe=6B29ACC1",
       "timestamp": "2026-10-27T20:59:20+0000",
       "diaSemana": 2,
       "hora": 17,
@@ -1280,7 +1302,7 @@
       "formato": "Foto",
       "legenda": "Hoje é dia de apresentar mais uma integrante do time do escritório Paccola & Pelegrini: Bruna Pelizardo, nossa advogada! ⚖️✨\n\nBruna ama verão, praia e calor, é workaholic e adora festas, das mais intimistas aos grandes eventos. Mãe de menina, está sempre pronta para explorar o de",
       "permalink": "https://www.instagram.com/p/De-KEfwBBNB/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/869573690_18242774317316302_3079182299475403549_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1E3YzyOGZZYQ7kNvwEIWxJT&_nc_oc=AdooytMZ_dK9cgbM_svczcZwuF9gm0O6-rFo_O4pWXXGzRFurODqmyGY6cPlrTLlPR5ha6UZW3xNmR04c6Tfom7h&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWkDMv7-fOcjx0UqynaAcdqqSe5K8-L4_epx9DFVWA32g&oe=6B2851BE",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/869573690_18242774317316302_3079182299475403549_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1E3YzyOGZZYQ7kNvwGd_Hq8&_nc_oc=AdoKknvkSAlxsNo_hlq3kUXLG_C8sf3Ved_JKj21F7fQlUMrwG2fSzp01LXcWUSqCw0q9sbOCiqcHzLgoBSThDkn&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXkFvFBAQNaB0dBCOX05k8HJbMiVURB2i8B3XAnv11cXQ&oe=6B29A33E",
       "timestamp": "2026-10-26T20:37:48+0000",
       "diaSemana": 1,
       "hora": 17,
@@ -1298,25 +1320,25 @@
       "formato": "Reel",
       "legenda": "Aqui a gente não exclui ninguém \n\n#advocacia #paccolaepelegrini #direitobancário",
       "permalink": "https://www.instagram.com/reel/De2OnbphBFd/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/863195176_18242313850316302_6067794648805618372_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=a1tXNV0ibNkQ7kNvwFLwxzu&_nc_oc=AdrvNTa7VpDRhojwwsQa_5TeKNbA-Bd2kIbUbQkstIdxAR_n2aPbPt5LYdi51HG6GuHNPwizQE8So4gZRXeBfwvS&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQK5RNcQa09QTsU8L0aJG0A7BRi1rcz0ZTrQ_L_JbkbXRjdivtXnNJt3lc7G698PCO4Pts-UyfujTA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQW1oV-tgSibnd-BtgMzdptDpPWeCS9gfdOqOrUYuoPWHA&oe=6B287E89",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/863195176_18242313850316302_6067794648805618372_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=a1tXNV0ibNkQ7kNvwEk8gxI&_nc_oc=AdpdTsyAu97fjeTz6wWtfF4Exd7gg7oAWGBSyEXcdFZzR4cT6eXWZfHo-1yf1qVVgz5JvDl8lyPxLYRvIaoA3d_m&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJL7FYnO_Yyt38XtkueSlb-o0WXA4rIx4TrzHjA0SB5X2Z5ySlVmUrYOclo8o7hHad8blMkabWydw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQV4Cs7ZpeuncLQgyzg9tZHwhh_VM_4FnxWft0xvwOTysA&oe=6B29D009",
       "timestamp": "2026-10-23T18:44:30+0000",
       "diaSemana": 5,
       "hora": 15,
-      "likes": 629,
+      "likes": 628,
       "comentarios": 10,
       "salvos": 26,
       "compartilhamentos": 28,
       "alcance": 11247,
-      "interacoes": 703,
-      "visualizacoes": 17556,
-      "engajamento": 6.25
+      "interacoes": 702,
+      "visualizacoes": 17557,
+      "engajamento": 6.24
     },
     {
       "id": "18135116290677359",
       "formato": "Reel",
       "legenda": "Fez empréstimo no Banco Mercantil? Você pode ter valores a receber! Consulte um advogado especialista e saiba mais.\n\n#DireitoBancário #JurosAbusivos",
       "permalink": "https://www.instagram.com/reel/Dez0UqDBEbg/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/858799987_18242212675316302_4959970434012931771_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=dAfYjF2ctQgQ7kNvwEd6xKL&_nc_oc=AdpWyfQgZ6v9ITn7ylN3WfYN1J6qixC_75zzkobxMmKf-QsVwENbizMiqwVPfltQS5tzaYji3hbrO2MLRtIt1Tph&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJgs_aUbtSwNYYySx1nHQTobIV3XoS5cMlcQgLydDyZl2vPtaa0xYnRRW_-a5IATIeC_VFZGCI2yw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXFiIPRrXCyiB_U93QRPDtmBValSsH8lyQd_yCrLMTzvg&oe=6B28699C",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/858799987_18242212675316302_4959970434012931771_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=dAfYjF2ctQgQ7kNvwHJ8mx-&_nc_oc=Adp4u1k2OOqMm9ZZ1kC-nMAEwoHr8ENnPSjvAzpE8PNOYV0i--G4xasSubEQgPFvlVEuhWZ2rVF9AKT5JP8nJkRK&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQKD8pNvOGUwk74oteqKBWCYHDysJZ4yW1VDDwbXdLjLptj9I7MQ1svhmfLAdP03P0q3_nUqtCN_jQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQV1p6wxGETCiSb4J3M942tIZvEgFkPDNx-shaiTcdy71A&oe=6B29BB1C",
       "timestamp": "2026-10-22T20:16:02+0000",
       "diaSemana": 4,
       "hora": 17,
@@ -1324,17 +1346,17 @@
       "comentarios": 2,
       "salvos": 3,
       "compartilhamentos": 6,
-      "alcance": 721,
+      "alcance": 726,
       "interacoes": 29,
-      "visualizacoes": 943,
-      "engajamento": 4.02
+      "visualizacoes": 948,
+      "engajamento": 3.99
     },
     {
       "id": "17952636855271567",
       "formato": "Reel",
       "legenda": "Nem todo match tem boas intenções! Fique atento aos sinais e proteja suas informações!\n\n#golpesvirtuais #segurançadigital #direitodoconsumidor",
       "permalink": "https://www.instagram.com/reel/DexUWwgBU7X/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/860107519_18242104036316302_1037211181815130349_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=UHRldQI8OtcQ7kNvwG6Vqor&_nc_oc=AdqhDzFhlKHeYKXvjRU1PXMyVALkBOb6fVLsQcny7ukXdPBOBPlrio8-D4OmhBuO4LEyXiZfUM97XUEhLZDFE0yJ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQLKqbsHlZ6U1vdjHUNgwRdnNU8TtZpcvkMNVk0Joc5fsTvePvs39l9uNvArAvXSThi2XiUMchJpmQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVMhjo0RO4AuIttngZo5wJYOWa_ryzXzmk7HC3BMq5x7g&oe=6B287223",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/860107519_18242104036316302_1037211181815130349_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=UHRldQI8OtcQ7kNvwEzJqbf&_nc_oc=Ado2L3AZXtnn81b-YZRvUWwAujx8aF9JpZyzOfwf0dImJQL3_mYq_rNQdF33H3RyWWkVmU6LLGwJOX9JDIRrC8Fm&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJGWgBILoGL2V4L8BKGCE6FS_NkD9XEKlTuW3nZbZZdJ5xV3jwTrZYSUu9cL2cJbLZ4FhyCoRi6jQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXAchu9FJWDFOuISvLr7cavCRoK2FdG-Ghy5jnk2QncFQ&oe=6B29C3A3",
       "timestamp": "2026-10-21T20:58:11+0000",
       "diaSemana": 3,
       "hora": 17,
@@ -1344,7 +1366,7 @@
       "compartilhamentos": 2,
       "alcance": 579,
       "interacoes": 21,
-      "visualizacoes": 749,
+      "visualizacoes": 750,
       "engajamento": 3.63
     },
     {
@@ -1352,7 +1374,7 @@
       "formato": "Reel",
       "legenda": "Desconfie de cobranças inesperadas e pedidos de Pix. Antes de pagar, confirme tudo diretamente com seu advogado pelo contato que você já conhece.\n\nCompartilhe esse alerta! ⚠️\n\n#golpes #direito #falsoadvogado",
       "permalink": "https://www.instagram.com/reel/DeuwypXhcQM/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/856219740_18241991227316302_7344388459760202563_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5oj9W_9Z2RgQ7kNvwHB5Ndy&_nc_oc=AdrfAw90SyERNhKPx5Pe_yJ9oSSsQgnliDVjaBKwgGOGUtIMtl1Hmc2oT0LTylp2gfXa3PQuHp1Q-HuyubVKVUrl&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQIWWzf65QVw68sHfEtdhrw80gdNsYP5dZ3VkYnt1tEba_av-kuoLJZldcsRmmHSDK-J9WrGAc9uiA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXmDyFo1d-BVlaW9gB-IJaQR_LZouOAm4mrK1EKz6CV5g&oe=6B285608",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/856219740_18241991227316302_7344388459760202563_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5oj9W_9Z2RgQ7kNvwFjtIAG&_nc_oc=AdoulHNsUtZMIQCBFeV-rmezOL_qkQLIURY6mYBkpZzuDQJtzz1yt4pQU_2Pe3zRrp7woLaVmjCSuOIGv32A2RyG&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQKqqDJE7iI6bSuqfVWTVFFYy0vmZ4SOGO2A5fn2coWKRnUd-Lrfy2IFnKalaxYhTIEQj-W1kCHOig&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWofPJ0Bsq1j1zP7Lt5UmRR9qnbVCLr4ZzolmCVejSG2A&oe=6B29A788",
       "timestamp": "2026-10-20T21:11:24+0000",
       "diaSemana": 2,
       "hora": 18,
@@ -1362,7 +1384,7 @@
       "compartilhamentos": 16,
       "alcance": 1951,
       "interacoes": 154,
-      "visualizacoes": 2522,
+      "visualizacoes": 2523,
       "engajamento": 7.89
     },
     {
@@ -1370,7 +1392,7 @@
       "formato": "Reel",
       "legenda": "se torna um dos melhores dias da minha vida \n\n#advocacia #paccolaepelegrini #clientes",
       "permalink": "https://www.instagram.com/reel/DesJia3hIO3/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/855692245_18241882513316302_692965859799359562_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=hOxawFJEHHYQ7kNvwFtln12&_nc_oc=AdqTT8KblQo4PuSbj6CtCWFPn_KM8w84cSsxuQMvY4gWOFpGf82g2gT9F3bxGf5MFeHw4GPXhZfLTlNBEks2h045&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJa913inXFQIz2jJrw8oM0_CU9h_DYYqMJWc_qD0BQUDVy_kaOdtvr3hlKB9IItidhKkHvxiQPDcA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVIIa7OzYYos2w7PAJjRYdzaKFNMqtxxvZ478ARFPU92g&oe=6B2856EA",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/855692245_18241882513316302_692965859799359562_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=hOxawFJEHHYQ7kNvwEsVyTW&_nc_oc=Adr2T_ctKTB8XaAYdHLLGd7SGuGgpauMCA2e692RdOdub9tTQ0x0YFL06BrGpS0CIO4M4mRtNXPoKCBOIkSlGqwX&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQLz3X5_zT-8Q7JVlEs9xcW725FsN-dTb7zLV7riy-F6Q6RhZuil4p72EqhV0ngodYfI2jvNP8cnHw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUnJTHmf_PypCg5PC63AW-CbKka9GENLoySWXzuKmDx_g&oe=6B29A86A",
       "timestamp": "2026-10-19T20:47:08+0000",
       "diaSemana": 1,
       "hora": 17,
@@ -1388,7 +1410,7 @@
       "formato": "Reel",
       "legenda": "Tá repreendido \n\n#advocacia #terror #halloween",
       "permalink": "https://www.instagram.com/reel/DejrOjdR9nk/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/851829326_18241461520316302_764966523951416479_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=paW38GHWZ_gQ7kNvwGaDrqW&_nc_oc=Adp8h065cF2I0pccFTI_JwDvFzCRq20r-0UK2QjXnanRFG_ViGuLWoQcTz3-qudlCv17v7xzKxrfVKQ_O4K9Tqqn&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJukW2KX23-ZI7kKrBN4tlLbQNat5tWIB3bKzMJsNJw6rMgd3_19k5K0Si0_L2GvmNCCcKkaSmFBA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXNsNf0-IXriTaAn6Fpu9x37WlpAsCeacjV45NSCL_pQg&oe=6B285080",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/851829326_18241461520316302_764966523951416479_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=paW38GHWZ_gQ7kNvwGUuk-h&_nc_oc=Adr3NRO81XJdwNcIWMoDLuF3zR5KdqeiI1OjJgT3nXh2S06FtWdTH-2zNMBIiYDrRLZZWUXEVjkOzcMIcUeWqs7Q&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJtM7EzMuyHcmfAWV8-9tqKVBBkm7D92d6x1jfcF7VwlGsD6fuyKA5iNc979SsZv87gs0aGoYh_yA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUzS7TG6lozdU4DaPBf7Yfusx6vhpriKdOw-Uem30K3EQ&oe=6B29A200",
       "timestamp": "2026-10-16T13:49:27+0000",
       "diaSemana": 5,
       "hora": 10,
@@ -1406,7 +1428,7 @@
       "formato": "Reel",
       "legenda": "Feliz Dia dos Professores! \n\nJá conferiu se os descontos no seu holerite são realmente devidos? Se encontrou RMC ou RCC e nunca utilizou esse cartão, você pode ter direitos!\n\n#direitobancário #cartãoconsignado #diadosprofessores",
       "permalink": "https://www.instagram.com/reel/DehxHYdhhm7/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/847227494_18241379743316302_6717756357490087030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=J0qnmGkqRrcQ7kNvwFBVS_j&_nc_oc=AdqBFIWGt5_2eYRvT_YtRR07145x_8aipu8sr8wSyxI1rn0pRDS71GWN2AgEJIsAQPgER8SIMPbJ8f0Cjrh51a3Y&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJACtqxdW-4Z3nSZJwN8j1LfvY7W5jOWg8_5soFegF5GlRjqljYUFsLvlBA0qhE8fMJaaznwQTN3w&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWPdmHqn-sm9wN6MJYdLB-dJXhO01yu_yrLsSkhG7A3Fg&oe=6B2857B4",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/847227494_18241379743316302_6717756357490087030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=J0qnmGkqRrcQ7kNvwHJeRI-&_nc_oc=AdpWVMkaKZwwgj3odO18j8RrSgYRLTr2FmcKB9zxPXIuyfcJW9IKxbDwj9XqGSAafIpoc-p08m47mMEa3N2KdsMi&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQKYN1l1apo4mDbjITMZX89_g1S3cmpDhvCCRkLoh5ZtZmjLvoP86baju0fAR8KLpJ-20vRyTr5XLQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQX3sctIjg-op7DoGlx9P_sHtLhgUrAMzhMjLjJapcPTqQ&oe=6B29A934",
       "timestamp": "2026-10-15T20:01:53+0000",
       "diaSemana": 4,
       "hora": 17,
@@ -1424,7 +1446,7 @@
       "formato": "Reel",
       "legenda": "Antes de aceitar uma renegociação, entenda se existe a possibilidade de revisar os juros e encargos cobrados.\n\n#direitobancário #revisional #cartãodecrédito",
       "permalink": "https://www.instagram.com/reel/DefP-TShWMf/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/845949682_18241271167316302_7103793511632082047_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QS5ad6n9toMQ7kNvwH2oNxR&_nc_oc=Adrt3nY2n2q_CjYQDqLmCqpjwgsw56VSCDXENetfIeLqQ0pA0ELJm9EmtwI4tK4YmZvF12rytHHUYHb8IxkaQSfd&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJDxOpEEWwTpQXG9JU6l8a2t96Cw0OxDY0ig2ruvmIk2_CCqdizF26py6111ZQzmjcBmdzcZXtH-g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWoYPCqbWU2RQ09N-1c8EyXUqIMiNri-HY1PvCgOfsQ2A&oe=6B285283",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/845949682_18241271167316302_7103793511632082047_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=aQ3pUAE1WUcQ7kNvwHk06-v&_nc_oc=Adp4yMbqMaXXuvkqGh814GPtsWHdnd2kSSeXnSbLLPMLEVBPP6sJ4IO8L81bmHUFte5kiGGAOvJKk4uHYh22okCV&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJy1HhgfM3r-Kg41zKytTxfA777qmY9S5AID5F27JkTb0z7CBmLf8CqVaupMuwEIqEvSuQ6hhMNkg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWlkkLXksCoAltG2kqUvhf7ekkvZEqAcA3U-CsBjzS6wg&oe=6B29A403",
       "timestamp": "2026-10-14T20:33:14+0000",
       "diaSemana": 3,
       "hora": 17,
@@ -1442,7 +1464,7 @@
       "formato": "Reel",
       "legenda": "O cheque especial pode virar um ciclo de dívidas difícil de sair. \n\nEntenda como a revisional pode ajudar a analisar as cobranças do seu contrato.\n\n#chequeespecial #revisional #direitobancário",
       "permalink": "https://www.instagram.com/reel/Declx11B_wx/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/844860414_18241156561316302_2908697289124538478_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xJNXI1lkVZ4Q7kNvwFTen_a&_nc_oc=AdoPHzcgDGoVV4knoQS4LvNDLSkl57NMkXH8wpJ8PoGjJ1i65w3-lf2Yqy444YvuYL4obBrz3vSMC4SlfsgRyRUE&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJUCbW4ibkA4f2G9OcLEDnuCOh35Kp3bR97-6JphBCAP9K-MBI-dg5j3h9C-3pm09deLbW0Wiuquw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQU3oLndndOeJ4qgQnvpYXLKAsSdMR8PUDzkL7t9Bekspw&oe=6B286C42",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/844860414_18241156561316302_2908697289124538478_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xJNXI1lkVZ4Q7kNvwHzmIof&_nc_oc=AdoLSZWHsVah_pOGSY7SHUxkbpApilIECq8Ta850U9tt5Y5UJPye6jc1U-cXf_fe4R-e658oxu-MRK2f1siR1CS5&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQLpf6Tnc2WIEI_jqhGAmSd0zrFHLfGXAkfExIJp_tZSwzaJ5_kkpl79eDhRdaJHyuif0wCwwjGg8Q&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXe4uybkJZIF7wJeNpiJVHQv5pgTARyTmKdbR8zd6R88g&oe=6B29BDC2",
       "timestamp": "2026-10-13T19:46:02+0000",
       "diaSemana": 2,
       "hora": 16,
@@ -1460,7 +1482,7 @@
       "formato": "Carrossel",
       "legenda": "Feliz dia das crianças! 🧸🍭\n\n#felizdiadascrianças #advocacia #direito",
       "permalink": "https://www.instagram.com/p/DeaDR0UGTYq/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/844544887_18241047493316302_2952558678717129836_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=n_L1llM1niYQ7kNvwG3zT0l&_nc_oc=AdqBQS1Tntg1tsff-EQn5ihvW2IbGi95ip6ViztN5O_G_ZZxqmN7LaC9Ww_jkezkgaCB1UhlCg2j0ZVJm3RJdHaX&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXLcXEHFHp-rqB9p2bgVpuGs-8DpxC4b2y1CJAFH_Xv6A&oe=6B28772F",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/844544887_18241047493316302_2952558678717129836_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2uCHc15vbkEQ7kNvwFkcFyn&_nc_oc=AdqyP9hEuZo4fG7pJol9zEYhgAG-EhuOVrLtgdAOJY7hqwG1m0AfiYnC-nchfEOm2WBgu8Y8r-W2FrXPmMGZZcHN&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQV_pXyvIuTUdAr8kmcIMEJ0WKamOTw_5vNYJdn7lDsYgQ&oe=6B29C8AF",
       "timestamp": "2026-10-12T20:05:25+0000",
       "diaSemana": 1,
       "hora": 17,
@@ -1478,7 +1500,7 @@
       "formato": "Reel",
       "legenda": "É sempre assim… \n\n#advocacia #paccolaepelegrini #direitobancário",
       "permalink": "https://www.instagram.com/reel/DeSVn1ABtdU/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/839806357_18240690391316302_2506361963985891683_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QrzaXpC7bEUQ7kNvwFZ7J98&_nc_oc=AdpUHGLjTcW43edIKksnsoAyqWIk5EG_ASalbIkFd9dxorVcvq_6CrtsLJZJS9vmNt4fbrzy-ZgFDb5JzM4hs27x&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQJG3USmo4PSPZcTbmvCOIckaTnufY-4mtP7bKx2YagPFpcGAKrzzMeWoqXwWyYaf5YOudl1Dhr9wg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQW_cRI01gdYM5TI0uuRyC2ZJFac3F0k6XXELsypQK5OrQ&oe=6B287E53",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/839806357_18240690391316302_2506361963985891683_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QrzaXpC7bEUQ7kNvwFdojWW&_nc_oc=Adqre6w1t3Cn4sR0_AMvbEzfmmkrnXqgxQiuuNcQdnXwmLGODvHQXki_v3OjYQ4Zk6YRHWZ8o3N-oktQ79bmz7RB&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQKkI8gDTewjKNWYY9llI-CYUVhBSCZwsHUmGWPk7qVw3bhRSFakXKYwUAaqBK_ew5aR_ICPkPG73Q&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVMRjxtiBrU8db2FBhuD0KAhUQuFxijS1U2J9L8ppmOTQ&oe=6B29CFD3",
       "timestamp": "2026-10-09T20:12:24+0000",
       "diaSemana": 5,
       "hora": 17,
@@ -1488,7 +1510,7 @@
       "compartilhamentos": 228,
       "alcance": 51658,
       "interacoes": 3060,
-      "visualizacoes": 65051,
+      "visualizacoes": 65061,
       "engajamento": 5.92
     },
     {
@@ -1496,7 +1518,7 @@
       "formato": "Reel",
       "legenda": "Seria tudo mais fácil \n\n#advocacia #paccolaepelegrini #boletos #wearetheworld",
       "permalink": "https://www.instagram.com/reel/DePx3R_hNyY/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/838442702_18240578935316302_339202654902425871_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HyU0rJSJIjMQ7kNvwFd17F8&_nc_oc=AdpnOwR_4ofbvfF9ELIOhEuvL8x1D9xlR9kx1d4tw48qId38RmwvHSr_oAV4yURV6ivd70cKrxeYaZ_n_44o6zAu&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQLvDZMY4PQQBSNcj5RqZAOX0mbs6ns5FvvjH1cofReuIsFG4Narchiof0RXLHUP483TEVoaHFJvxQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQU1QgIZsTWcpKs9vSz0NDk0h-IAFPGalCoRBqi2Fg3yRQ&oe=6B287A63",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/838442702_18240578935316302_339202654902425871_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HyU0rJSJIjMQ7kNvwFymlPP&_nc_oc=AdrjJX73JAdkogR62feIxu7YHZDHC6x73jSQX0qCFoBQBewNtML6tWiX3jSAmLBCDoA5Duuxd4zjBsY4TAQ6tQ3c&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQKTqWi-Q7XkxkAplQbkGG6PMvtWevv89qk2dR92bRVMYXzlJOocD6yIxSXPNiCTcLQyvyzSZk6Jmg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXKAB3QUzDrK_KitkxxeFVwBnZuv4mce119LTfgo2ixOQ&oe=6B29CBE3",
       "timestamp": "2026-10-08T20:21:28+0000",
       "diaSemana": 4,
       "hora": 17,
@@ -1514,7 +1536,7 @@
       "formato": "Reel",
       "legenda": "Vai renegociar uma dívida? Antes, saiba exatamente o que você está pagando.\n\nO DED pode ser o primeiro passo para entender essa conta. \n\n#direitobancário #dívidas #superendividamento",
       "permalink": "https://www.instagram.com/reel/DeNHLknhuMz/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/841651330_18240469933316302_8908359235511979773_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=PjS1z9j69GUQ7kNvwHELGsB&_nc_oc=AdqOUrZuwHc6zSeIVgYWsqcKt2J-sGP_IoIwnoqJQK2TkS9RYMY8-xUiuvWxcg8H5vLpfmJSkD5ZIkkL7azKfVcn&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQLpqiExrE9WsEGrXgSffU748Lt79sADaezfFLSfAnKUTtdz7_nc7rKP2vFXpTHLUN2Igdwr8J925g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVkB5ceteN4VrOJmTTcBxMYVGI6aYZzXXEOQvaus-Nm8Q&oe=6B2880B1",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/841651330_18240469933316302_8908359235511979773_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=PjS1z9j69GUQ7kNvwFBslpK&_nc_oc=AdpJUv5MpG6Zj4URiAZHyJ4JjO-KxY_DjzbIdUMHAfldz0_CBnLAvI5FPn6fZHIn-3qWuAGjU-5GIxurcIPt-WmA&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQKxQyATdMkHAhryas2JvFJUbIIllkJPHMj_UH0gviY5pLR7IrfFW1juiy4mBsQfAhqkyeXklD4Dog&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVqYE6PUflAlMR17fNYuU1NlGBP1aVvNuQoSj4j0FfGpg&oe=6B29D231",
       "timestamp": "2026-10-07T19:32:27+0000",
       "diaSemana": 3,
       "hora": 16,
@@ -1532,7 +1554,7 @@
       "formato": "Reel",
       "legenda": "Mas calma! Todas essas coisas tem solução, só basta você ir atrás e querer mudar. \n\n#advocacia #paccolaepelegrini #trending",
       "permalink": "https://www.instagram.com/reel/DeAAoMfxs_C/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/833846763_18239890846316302_2560460186610285656_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2c31juLRaSEQ7kNvwG5wr2I&_nc_oc=AdprEJ9_wMLmKPjj2DlyxslhLastV_-0VZ4H0mPkt1wyhRxTgMWCXb0XffAvmA5knaWE6MQVnY4lsefoSYdjZfFp&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQK-BnnJwluD41srmz9XP4eFBvQv0YCwyfPziIrW9_oZAetgtrSueawk_Y-8egnpL1eurVPnnNorNQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQW1CJPICuslHI33uFzCuIdIe-MmC7YzWuHM3DkQNCm4Wg&oe=6B288297",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/833846763_18239890846316302_2560460186610285656_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8ewSZGkWORMQ7kNvwEjr-MQ&_nc_oc=Adorp-vlUjL3HILX-HgQXC-BBwlHJ0uXkBTXT1P3l1uKCD3p4iANd2sbFNCsQ7OJBwJxc7whIK7c9cadcDUW8-Ts&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQL-KwTs8hOAHvYRbx0iaFOPrVgwvkOmtImG0t7j8Ni951jA6r-uQMiyhsaGmeVW2n84LkQOdPFWBg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVUuCfhyeyYiLV-sNy-YdEqgxdbtflEI6iMHYwPkgPc5A&oe=6B29D417",
       "timestamp": "2026-10-02T17:23:42+0000",
       "diaSemana": 5,
       "hora": 14,
@@ -1550,7 +1572,7 @@
       "formato": "Reel",
       "legenda": "Fazendo planos com o dinheiro que eu ainda não tenho, AINDA! 😂 \n\n#advocacia #paccolaepelegrini #dívidas #direitobancário",
       "permalink": "https://www.instagram.com/reel/Dd9078YB17Q/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/831354513_18239799163316302_5437975247028979087_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=L5KQLEyt5-EQ7kNvwGL20EV&_nc_oc=Adr1fNxaW0BSi_85ZrwKLHLt1IIHyGexBonYiyp8ivzCN-aKIYHrWatNDDn0semGRtuE04qGBQmxSnpklY1EzB4Y&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQJAYLVb4FXcHP-F7iL7vFVSXuMQEHapGKEaRw8mVaaGrmXUutD9aQRFRcKq9pv8vbsbQSXWS7ZH8A&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXprGyD2YUhRrL3l7nefl7paQQ_21WFyfURyviUGTCJ8w&oe=6B287A04",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/831354513_18239799163316302_5437975247028979087_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=L5KQLEyt5-EQ7kNvwGphZXT&_nc_oc=Adobx-Iw4weh8TZRU898HEDUrg8UtDfxuaJBORdXa3fobwPys4q9KxqMBT8XmIOiFnCwtPAZ2xREz7iwIUzRWK-H&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQLCWBuf3vfy3o2psTg_CQZL2XWvrB6AOMM3_YnVXM8P4KGSDx1PPe5yNBySbRxXhb2Qasuvn-Z9OQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVYLQRY4eZgTTGYLsqi9hwc892Be-Np48BUIKGqSZr2-A&oe=6B29CB84",
       "timestamp": "2026-10-01T21:02:01+0000",
       "diaSemana": 4,
       "hora": 18,
@@ -1568,7 +1590,7 @@
       "formato": "Reel",
       "legenda": "Descobrir que o plano foi cancelado só na hora da consulta pode ser desesperador. Antes de aceitar, registre tudo e entenda se essa exclusão foi feita corretamente.\n\n#planodesaude #direitodopaciente #cancelamentoindevido",
       "permalink": "https://www.instagram.com/reel/Dd7Qg7PhIqN/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/830197224_18239687083316302_3708950156982237274_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GEjJDA2xo68Q7kNvwFigP5O&_nc_oc=AdoKQJZOO37ijvUxZ-jVOFIFM4WyeRAIwSmau69acN3-rTSHgD6QLPPx0ulULGgDpht-W5wLWqmf-OKvx2PM-FmD&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQLDX9yqDw3UD6zdrnkdXWVTYKY3NxluFoV4vV_aE5viDyVVBM7KRbcgTh88lEh2yMRDo_xMiQ7KbA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQX38St9UHN96vzGRVkdP8SgtUbQ-3Rt1RYNpHnV1Ec5rg&oe=6B2872A3",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/830197224_18239687083316302_3708950156982237274_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1EPmqyurRS4Q7kNvwFQDhPl&_nc_oc=AdoSXIy56Q7zv9-0sxx3oeIuG168ve84wEQ_oCYhgUie-7_LaTzuankgZbu0L7M3LtJNMea2ZZwyMxuvv48GJqcZ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQIyxhOiFYOT62iDf0YsgUC8fkBDR3ujk9GmBmmvbkDpdRrTBmExpyrnkx6ojSxKF0HyYVtuN-KJdw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQV_yQ1vP24N1vJeyJyBeAS7LijeA_7Q9vALoZE0RYxhGA&oe=6B29C423",
       "timestamp": "2026-09-30T21:05:19+0000",
       "diaSemana": 3,
       "hora": 18,
@@ -1586,7 +1608,7 @@
       "formato": "Reel",
       "legenda": "E essa não vai ser a última vez 👍🏻 \n\n#advocacia #paccolaepelegrini #gov",
       "permalink": "https://www.instagram.com/reel/Dd4pQEABwI2/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/831423674_18239574583316302_4683237577537440192_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Sar8MX2HTtIQ7kNvwGXFCeU&_nc_oc=Adq8GfZinrQbSdiHZFrc-kJOb1hbpX2C47KW3zL_atoHWVwSG3Obg378pWBlljj1_V0PjMLQ5nmlg4UldsPV7xps&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQIxOU2_wIq3YTCD0NpqcAntTdkXAjwON8EDUVHmZrl30Aj829ByI2RB2QlccCn4sjnGRdVsXbaxXA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUClmxj1xNKlwfRoWkKFVAXGHVHu441C_Gaf80NlKhBfg&oe=6B2860BC",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/831423674_18239574583316302_4683237577537440192_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=m9htMHTXiM0Q7kNvwH4o2wS&_nc_oc=AdoTU-InhYbV6Ni3wf_s5UK_0LySGpPo5SqsYweFpWnsUiUvCyWVrGGa835mHR-RMf-87RHW2bGxJEkitIrQRSb9&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQInWIUqO3EwR53I99eKCcm1iHX7pFELjjHO1hcAvtYH3gbzcKS8_5Y6crQbjkIpymg4xOw1sbWu9A&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWHW-eGQq3DOWLzft5i39vYVaKCF3u24QUPsTzQtUHpoQ&oe=6B29B23C",
       "timestamp": "2026-09-29T20:44:21+0000",
       "diaSemana": 2,
       "hora": 17,
@@ -1604,7 +1626,7 @@
       "formato": "Reel",
       "legenda": "Foi viajar e sua mala sumiu no caminho? Registre tudo ainda no aeroporto e guarde as provas do prejuízo.\n\n#bagagemextraviada #direitodoconsumidor",
       "permalink": "https://www.instagram.com/reel/Dd2AXbMh9F5/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/825324007_18239461615316302_8198601979236307102_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=U3goNsbo-gMQ7kNvwERI8YX&_nc_oc=AdpuwFiuiVjwjSs5uKkOPeA9_5D9T2SED1g5YNfO2K2Psl-0jru0MY7leUo_sHjlTI7YdBVSDo5UgpXNsWZnvFcm&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQLJdQhCGtiVE4M7qUxBbQvrsSAc7uWGPSXiSSUu9gcYoR_-IGbTulS2sOXgvieNEiE5eI69V3ZKtg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQV2T89gzJEYN5t0U_8-PZjVmI8dvUQZGclw8dYjOWaCcA&oe=6B285EAD",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/825324007_18239461615316302_8198601979236307102_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Chfc-jw5dgUQ7kNvwFZFf-r&_nc_oc=Adrm5xdtFgGDwr9IYZT2oVw71eOv5yZ16iMAtk2f9LaX2X3rG9BpiN6TsMvlnzb53O7jsqjmoEXAMvF_r0PgFC7S&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQJLfhKUOQ9wsdyDpxv4pt_OrHBsz9ZEac_Hk-Gkc5SbYffjHshwRzfambP_91fY0zzem0Pe7jkHgg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXrx5Ilwl2jpN2maAHEp7ZMG9R6ES_KJawW1rIScUDVrQ&oe=6B29B02D",
       "timestamp": "2026-09-28T20:08:11+0000",
       "diaSemana": 1,
       "hora": 17,
@@ -1622,7 +1644,7 @@
       "formato": "Reel",
       "legenda": "Passou de 50 já começa a ficar sério 😂 \n\n#advocacia #paccolaepelegrini #comoeureagiria",
       "permalink": "https://www.instagram.com/reel/Ddt0rzUxYUU/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/823869325_18239086258316302_6921841094655796742_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8MD_nCHHYXAQ7kNvwH9FW8H&_nc_oc=Adr0x5KCWvvM8q_Pp07W31AHcD_I7aw_PGAGxEWCuzti5Hezgq47a-ycRCkD2-fBX65RwCWtQw3fBkhwxnPgLcmv&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQIBKFvojha1KN9p3DnFJ_Gb6HCQUZzVu8Grzx8s-PyqAJZKhnxjDifBVOc6zlVoLpqxIwrK4zS0NA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVSi633AnJOFnPWFVU6dSMO0iahgDPxVViXr6W8uOa_8A&oe=6B28699C",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/823869325_18239086258316302_6921841094655796742_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=dxrWdsuli64Q7kNvwGmU3GB&_nc_oc=AdpQmPiypy8ZLGE7UW84DjlvQxKnjPhbL6fYgEvppq4L6Q9rhEHLmIWzdqNXGkZhoCeouH3aK99cb6Xfu88xy_Wy&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQKQsKU9zprEB7DH5ZXlIhe9KhWTdac1eRM_ejiF3PBBr4RHubFbCA6BYmPDMLG1rpIFD3mRFyonYg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWNul0EyGiQFcoI6SlSl3QRhGWHLqFi5EWhGyMUdj8_Aw&oe=6B29BB1C",
       "timestamp": "2026-09-25T15:54:37+0000",
       "diaSemana": 5,
       "hora": 12,
@@ -1632,7 +1654,7 @@
       "compartilhamentos": 25,
       "alcance": 11899,
       "interacoes": 299,
-      "visualizacoes": 17644,
+      "visualizacoes": 17645,
       "engajamento": 2.51
     },
     {
@@ -1640,7 +1662,7 @@
       "formato": "Reel",
       "legenda": "O golpe do falso funcionário está cada vez mais convincente.\n\nSe você foi vítima e o banco negou o ressarcimento, não aceite a primeira resposta sem entender seus direitos.\n\n#golpedopix #golpebancário #direitobancário",
       "permalink": "https://www.instagram.com/reel/DdpIAXMBr0a/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/817134900_18238883164316302_522849623621865901_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=63P8KAa_BGQQ7kNvwGsUQA3&_nc_oc=Ado7Vg2DZhGWbd9T8fjBKihm3iR9UhliYx_PvPWte_T__VGqG2yAGRobqjO7bZYjPjbuiLtdpbjVIRq7Q3JFdvre&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQI3tiSirQiKRbLdA36GeJ7LHkUx5P6Vdn-j9UMX5QX3PvjwWO3C5OJ64DSfhFDKSnKhg87nBq62cw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVgU2RkW9xR6clV6uC2fKPTbGEieX3Uj1tVPJOv1YvVFw&oe=6B285737",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/817134900_18238883164316302_522849623621865901_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5ohKEPcdBzIQ7kNvwFMkD8d&_nc_oc=Ado0OQWENr1LoxvoJI3S3NCRXrMoxbPhOhuI2EZKJ0-4_9S8uBf5Up4hYzrcMLVcRrfWWOplcdXSQcmsanLYKysf&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQKNMSTRB5pEJRi_gT2t-mOCGdBfxMfV5eqfHRri0rOLS4wftO0Or_G7plq52CCSdZt8fVXJElsG7A&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVx4IK9FU6bYAs6RRsgvL1ltSsMW-D-nAONccHvO77mnw&oe=6B29A8B7",
       "timestamp": "2026-09-23T20:07:27+0000",
       "diaSemana": 3,
       "hora": 17,
@@ -1652,36 +1674,18 @@
       "interacoes": 25,
       "visualizacoes": 1398,
       "engajamento": 2.39
-    },
-    {
-      "id": "17888923482457204",
-      "formato": "Reel",
-      "legenda": "Assinou o contrato? Isso não significa que todas as cobranças estão corretas. Seu financiamento pode ter pontos que precisam ser revisados.\n\n#direitobancário #financiamentoimobiliário #revisional",
-      "permalink": "https://www.instagram.com/reel/DdmmZvEhEoE/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/816953207_18238773577316302_1810670519707864316_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ztTPMP1k9yoQ7kNvwE8HaKh&_nc_oc=AdqkM2OMdWF0_EWfv3a9hb2aQ5oimpdCi-lWkf5iBqeGgCpgIofg4Xy07o4oswjaWprZPU6wvHRLqvT3hSmoKKgo&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQKU7G_rM9ny49D2LNL0MIb35b7gWc6Lv79WbgWq5QcHcQtK2IxLe8_szAz_ke5M-N5fX6W6sOiimA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUbqKzFSUO6_xcCHV24c-58t2-my7t6gGhr5mzc_zbGGw&oe=6B2855AA",
-      "timestamp": "2026-09-22T20:32:57+0000",
-      "diaSemana": 2,
-      "hora": 17,
-      "likes": 23,
-      "comentarios": 0,
-      "salvos": 0,
-      "compartilhamentos": 3,
-      "alcance": 1096,
-      "interacoes": 29,
-      "visualizacoes": 1387,
-      "engajamento": 2.65
     }
   ],
   "porFormato": [
     {
       "formato": "Reel",
       "posts": 55,
-      "engajamentoMedio": 4.97
+      "engajamentoMedio": 5
     },
     {
       "formato": "Carrossel",
       "posts": 4,
-      "engajamentoMedio": 7.31
+      "engajamentoMedio": 7.62
     },
     {
       "formato": "Foto",
@@ -1691,15 +1695,21 @@
   ],
   "mapaDeCalor": [
     {
+      "dia": 3,
+      "hora": 18,
+      "engajamentoMedio": 4.31,
+      "posts": 5
+    },
+    {
       "dia": 2,
       "hora": 18,
-      "engajamentoMedio": 6.92,
+      "engajamentoMedio": 7.03,
       "posts": 7
     },
     {
       "dia": 1,
       "hora": 18,
-      "engajamentoMedio": 4.92,
+      "engajamentoMedio": 4.9,
       "posts": 6
     },
     {
@@ -1715,15 +1725,9 @@
       "posts": 6
     },
     {
-      "dia": 3,
-      "hora": 18,
-      "engajamentoMedio": 4.14,
-      "posts": 4
-    },
-    {
       "dia": 5,
       "hora": 13,
-      "engajamentoMedio": 6.22,
+      "engajamentoMedio": 6.21,
       "posts": 2
     },
     {
@@ -1747,14 +1751,14 @@
     {
       "dia": 3,
       "hora": 12,
-      "engajamentoMedio": 6.4,
+      "engajamentoMedio": 6.39,
       "posts": 1
     },
     {
       "dia": 2,
       "hora": 17,
-      "engajamentoMedio": 4.33,
-      "posts": 4
+      "engajamentoMedio": 4.9,
+      "posts": 3
     },
     {
       "dia": 6,
@@ -1765,19 +1769,19 @@
     {
       "dia": 4,
       "hora": 17,
-      "engajamentoMedio": 4.91,
+      "engajamentoMedio": 4.9,
       "posts": 5
     },
     {
       "dia": 1,
       "hora": 15,
-      "engajamentoMedio": 4.18,
+      "engajamentoMedio": 4.17,
       "posts": 1
     },
     {
       "dia": 6,
       "hora": 18,
-      "engajamentoMedio": 5.31,
+      "engajamentoMedio": 5.29,
       "posts": 1
     },
     {
@@ -1789,7 +1793,7 @@
     {
       "dia": 5,
       "hora": 16,
-      "engajamentoMedio": 3.7,
+      "engajamentoMedio": 3.69,
       "posts": 1
     },
     {
@@ -1801,7 +1805,7 @@
     {
       "dia": 5,
       "hora": 15,
-      "engajamentoMedio": 6.25,
+      "engajamentoMedio": 6.24,
       "posts": 1
     },
     {
@@ -1841,25 +1845,43 @@
       "formato": "Reel",
       "legenda": "Sempre tem uma 🤣 \n\n#advocacia #direitotrabalhista #escala6x1",
       "permalink": "https://www.instagram.com/reel/Df22iXDhZdk/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/910869298_18245441401316302_4523119155564654153_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gzKR05WwyRwQ7kNvwFt2qF9&_nc_oc=Adpb-d4dkr5xU55uUKajz6RAfpDCSAXGnzvFEtHSJt0DNTYhL9iUzHIx6SmAaMWEx3dZ_ppqTi6rG1JDxcC1Jss7&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQL5JzW-98HJbKPYlEzKPos19VznhzxxQWTuG1rlqNVB4BCdaSQyfQF-zsWiEEMnMEZZ2bQqUxgYPg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUZIzL7c35P7PZZCd6NhM0KSZCx-TZ1FItqmz_go8k-aw&oe=6B285D3C",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/910869298_18245441401316302_4523119155564654153_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gzKR05WwyRwQ7kNvwFyJc8R&_nc_oc=AdrU4YsyCZdK39m19GLvKveEk16v1hJrHazuY6oUGiWAGF0KlCf3PO1dMV4DKJjGIcIE_bfTTY2odS0IIC9ARJfk&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQL_R64d9xIC4Az8tZIU0MBtpAbjk8QyfxTy3yCLeHEJyaQgDOD7xcoYnoO_PuzguTebfjDN7i2jTA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXchYLHYi2hmUNTahP0wQJ-hdQWjYRVCCBPVJp4aRjT2A&oe=6B29AEBC",
       "timestamp": "2026-11-17T21:09:19+0000",
       "diaSemana": 2,
       "hora": 18,
-      "likes": 45314,
-      "comentarios": 162,
-      "salvos": 1365,
-      "compartilhamentos": 2747,
-      "alcance": 287551,
-      "interacoes": 50281,
-      "visualizacoes": 369269,
-      "engajamento": 17.49
+      "likes": 46534,
+      "comentarios": 167,
+      "salvos": 1409,
+      "compartilhamentos": 2835,
+      "alcance": 296266,
+      "interacoes": 51655,
+      "visualizacoes": 378183,
+      "engajamento": 17.44
+    },
+    {
+      "id": "18346005601262703",
+      "formato": "Carrossel",
+      "legenda": "Vai viajar de avião? Então já salva essas 4 respostas para não esquecer seus direitos caso aconteça algum imprevisto durante o voo! \nSaber o que solicitar à companhia aérea pode fazer toda a diferença na hora de garantir seus direitos como passageiro.\nCompartilhe com quem também ",
+      "permalink": "https://www.instagram.com/p/Dgs68kAmX2C/",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/952264214_18247355572316302_790578548553242944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sXcXYscw8csQ7kNvwEG-bc3&_nc_oc=AdoFFmrQDaMWqAxJJBhXOe3BdxMxFJbI60vA9bxqFhLKufcHkfCfQcgT96ccmYfG8k3JbiOCqAJZA_twBxD3AKhp&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQX0Om3toCQpOA2FAdTOzy14uaHqehXZaD8tyuURqO_A_w&oe=6B29D876",
+      "timestamp": "2026-12-08T21:00:01+0000",
+      "diaSemana": 2,
+      "hora": 18,
+      "likes": 97,
+      "comentarios": 3,
+      "salvos": 112,
+      "compartilhamentos": 48,
+      "alcance": 2723,
+      "interacoes": 264,
+      "visualizacoes": null,
+      "engajamento": 9.7
     },
     {
       "id": "18093086723259483",
       "formato": "Reel",
       "legenda": "Alexa, amenize a situação! \n\n#advocacia #paccolaepelegrini #reelsfypシ",
       "permalink": "https://www.instagram.com/reel/Dgh87kexAmc/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/945554133_1847158299799517_4543426339068877998_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=IynQdrmpUiUQ7kNvwGt1zi0&_nc_oc=AdpYURPtgJ8h0_ZVKNi_h8geEDVLbc4gB8Io2A4n4lySP3RJCPPuendZMeRGYq9sSQNyrUwr0AqOCluYLkXJGUYa&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQLVgL__gV0ARXshxLZY5GUjPyYQqYQBqTyHZXOusFpcjXj7YvecJiglqFUT8wa8JAfovG0jBkQltw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWHyeGemmbXfWuXSIZWViTSYRebAziWHwDecalaDtIHPQ&oe=6B2866FB",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/945554133_1847158299799517_4543426339068877998_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=IynQdrmpUiUQ7kNvwGiaPN8&_nc_oc=AdqXwxX7UaDXPMlRzMIjVrNcUbELGXbLz27r1lRpmIHplprseXO8mQihdsxF8OXhyVOF-qSi8ijO2IGA1vq8MWhx&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQLL8Jebk4AUNNkCt6bspeVp59q_Aj9a4db2jQyr3BMrOt89eXwaF1QIHfy8rl69Hi3XamJf_S8H7A&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQUeZaOtBTv_v47fX7thWSj49bVT1YgaN37D-X64g041FQ&oe=6B29B87B",
       "timestamp": "2026-12-04T14:48:03+0000",
       "diaSemana": 5,
       "hora": 11,
@@ -1867,35 +1889,17 @@
       "comentarios": 5,
       "salvos": 4,
       "compartilhamentos": 24,
-      "alcance": 2225,
+      "alcance": 2234,
       "interacoes": 194,
-      "visualizacoes": 3100,
-      "engajamento": 8.72
-    },
-    {
-      "id": "18346005601262703",
-      "formato": "Carrossel",
-      "legenda": "Vai viajar de avião? Então já salva essas 4 respostas para não esquecer seus direitos caso aconteça algum imprevisto durante o voo! \nSaber o que solicitar à companhia aérea pode fazer toda a diferença na hora de garantir seus direitos como passageiro.\nCompartilhe com quem também ",
-      "permalink": "https://www.instagram.com/p/Dgs68kAmX2C/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/952264214_18247355572316302_790578548553242944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sXcXYscw8csQ7kNvwEF6KME&_nc_oc=Adr495u4Ku0k5cWaRU1sLOfNCgYxPz7Bxo3k0Q1sa2-6-gKqUjbkuy3KJupd6fvBEDSVwP00JH6bIbouUcf_Tn_m&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVNjEr17BWkRuevt03Bczi5th0yoEPoDmL_Z2Q4UefPJg&oe=6B2886F6",
-      "timestamp": "2026-12-08T21:00:01+0000",
-      "diaSemana": 2,
-      "hora": 18,
-      "likes": 80,
-      "comentarios": 2,
-      "salvos": 87,
-      "compartilhamentos": 36,
-      "alcance": 2460,
-      "interacoes": 209,
-      "visualizacoes": null,
-      "engajamento": 8.5
+      "visualizacoes": 3113,
+      "engajamento": 8.68
     },
     {
       "id": "17905511868375881",
       "formato": "Carrossel",
       "legenda": "Ser um pouco egoísta às vezes faz bem! 😜 \n\n#paccolaepelegrini #advocacia #glowup #2027",
       "permalink": "https://www.instagram.com/p/Df0RYINmUg3/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/907794667_18245316352316302_3090364765190726129_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=o6Wka7z2ZFYQ7kNvwHbmv5x&_nc_oc=AdrfsDQzUZCBjP7JTAoRs599DwQqAap46wvR9qz2wVworjRnl3v2jG-OTP-jsdSiZyGWfSSIpcKqJWfs2bEAuzvv&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQV62ZWzMTqXCqcyLSClnIn2-4xcvCqHGMlx6uZrDbqaPw&oe=6B285433",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/907794667_18245316352316302_3090364765190726129_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dfH0hJoMXnMQ7kNvwHJYFpW&_nc_oc=AdrwtZN413te_-VGZ8grMs81_6PAN28568daVBKjl0-kCuXjkHJTLOvz9k2N3ZIMp0mT03o8zjQRivt1rzMq5t7x&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVOkp4nkKtnqkiim1BsKMoCp4V3TfRtaHPekMnTUO3HaQ&oe=6B29A5B3",
       "timestamp": "2026-11-16T21:00:01+0000",
       "diaSemana": 1,
       "hora": 18,
@@ -1913,7 +1917,7 @@
       "formato": "Reel",
       "legenda": "Imagina juntar dinheiro pra comprar seu primeiro carro e perder tudo em um golpe… Infelizmente, sites falsos de leilão estão enganando muita gente. Desconfie de preços muito baixos e confira tudo antes de pagar!\n\n#golpedoleilão #alertadegolpe #paccolaepelegrini",
       "permalink": "https://www.instagram.com/reel/DfF2EKLBoFz/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/871080562_18243212650316302_2636169895930941290_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=erzoZ-0mW9oQ7kNvwG01KNW&_nc_oc=AdpPI3_rfXd4j1fhqai-L_uEQ2r2Nxi5jpbTg1iaznupmVfyEmte0XZnHRpjKQYaEGgQ5Mk5upAYfLKfKyL1JU-U&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQI_g5nh5LECECVV2LAhyVrNYYEHohsvmCO6ji5bkhrtnCHQNT5sSAI8U6ZPjqCTQiXb5POmRsgb7Q&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUnM4AlvtBGoZAw4FQ1V6jkvPlxF0vBTRLtz7YR9nTNjg&oe=6B285F47",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/871080562_18243212650316302_2636169895930941290_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xO-GjM9VoWIQ7kNvwHqnS76&_nc_oc=AdqTWZytixLoS-350mipIBASPeYt8-mNBWseAInHkQq_7iD92h-PcTSSnvCYDtIVSspC840NDjUGWguFCzptp1bD&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJ_ZKtwgmdyJH1oa5brVQwG4m2bDgd4yB6KsCsewvVbhtzBEqVujnmPKfyplSkvtF_1FgYsbHet3Q&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWOem-CVYjCMnWBeQ9CnWUuyy0nKffKMTzmzQRoR3BLnQ&oe=6B29B0C7",
       "timestamp": "2026-10-29T20:18:42+0000",
       "diaSemana": 4,
       "hora": 17,
@@ -1933,25 +1937,25 @@
       "formato": "Reel",
       "legenda": "Senta aqui rapidinho e responde com sinceridade: sua empresa tem esses 3 documentos? \n\nCódigo de Conduta: mostra como todo mundo deve se comportar dentro da empresa, do respeito entre a equipe até a relação com os clientes.\n\nPolíticas Internas: são as regras mais específicas, com",
       "permalink": "https://www.instagram.com/reel/Dgz_lq6h1uK/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/958111045_2189589471931134_1981927603713699248_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QZ-vuQp_rAAQ7kNvwEMegOU&_nc_oc=AdqLJOBseG37OmuqqJYCfmyFrpL2mMM48MDQ8A1vwClIfvyrJRf0wkCPhjQcaGuEHCwA9Oh-LGtSo_epQtGdvB79&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQKnkkZv0mzrKltcQB8DtydfFw3z-lAlejpWZYOyz8RfmLORwPtKpqRi74MNGiYDVyc4iQoYFQTTXQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQX12sBI0qWemyuvc67PaL5bEAfHjacJSYlTUZW1aJGc2Q&oe=6B2875ED",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/958111045_2189589471931134_1981927603713699248_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QZ-vuQp_rAAQ7kNvwHi8u-U&_nc_oc=AdpWHc2Ty0zvIlBjSkphpl4Y_LonLXiidRxHlhUN_Vf0SNxc7IERrBFuQt6wKeHe9HzplouuQV0GKqo2QE9jEJlj&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQLTAm4RjeBDh5nKBS8zs_TouHA17AvNSX7_3Ly0zt1S_AtDWNuxXOKr_SV1rXN-mIEm_WED9D2ixw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVz6cktFUZLk7lq5wVHaHuJDHUCZpldi8H-mTzaRu4m-g&oe=6B29C76D",
       "timestamp": "2026-12-11T14:57:50+0000",
       "diaSemana": 5,
       "hora": 11,
-      "likes": 19,
+      "likes": 20,
       "comentarios": 1,
       "salvos": 0,
       "compartilhamentos": 2,
-      "alcance": 1524,
-      "interacoes": 25,
-      "visualizacoes": 1922,
-      "engajamento": 1.64
+      "alcance": 1535,
+      "interacoes": 26,
+      "visualizacoes": 1939,
+      "engajamento": 1.69
     },
     {
       "id": "17990166063065799",
       "formato": "Reel",
       "legenda": "Escute com atenção! Dica valiosa 😅😅 \n\n#advocacia #paccolaepelegrini #revisãodecontrato",
       "permalink": "https://www.instagram.com/reel/Dga5VQyuLjR/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/938665657_18246829801316302_1139665713963301842_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=EiQLUc8E8l4Q7kNvwEhBczj&_nc_oc=Adq8mJwj1PEZUCl_rSyh7iJ99eSEYkG2lX5luC2LRJddaBd37DWLsPHhtOtIxYmleNzsQVpgbzwcskuiDxL001OJ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JYlBVPt54s3PIZLxnLOiMw&_nc_tpa=Q5bMBQIV9oUkighIUGWsre4lWmRmIby7WluD_xm9hwah_mC5WB3kYs46WT_0SyF7twWaLrzXpGQbmWCp7w&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWFuBkIAJlwJ-j4RP5Ar9cFp-bwsK-Ej97HA1uE6Jxxbw&oe=6B285FCD",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/938665657_18246829801316302_1139665713963301842_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=EiQLUc8E8l4Q7kNvwFvPMQu&_nc_oc=Adq3kfcMoB-50VPAY6D65osgU5ZAlvijA04JgLknTravfGXeSkAaqVVw9wG4RQaxV_oiMxrrPx4SMNWRAQ1SSrJT&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QUR6L1ewmpXn336wwbbAgg&_nc_tpa=Q5bMBQJze8M9Tp9XW6xkkg5jz72ltFHKJ1CZjOx33aDh54GTL5Q6sF-eqe95TQ-BOO8e3YnPA64mxTrMTA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXpEj6ODpwSM8gEfNTSfkr-rCy5Cfe6JPupvcq0H_w04Q&oe=6B29B14D",
       "timestamp": "2026-12-01T21:00:05+0000",
       "diaSemana": 2,
       "hora": 18,
@@ -1959,17 +1963,17 @@
       "comentarios": 1,
       "salvos": 1,
       "compartilhamentos": 3,
-      "alcance": 1081,
+      "alcance": 1083,
       "interacoes": 19,
-      "visualizacoes": 1913,
-      "engajamento": 1.76
+      "visualizacoes": 1919,
+      "engajamento": 1.75
     },
     {
       "id": "17981087345899503",
       "formato": "Reel",
       "legenda": "O golpe do falso funcionário está cada vez mais convincente.\n\nSe você foi vítima e o banco negou o ressarcimento, não aceite a primeira resposta sem entender seus direitos.\n\n#golpedopix #golpebancário #direitobancário",
       "permalink": "https://www.instagram.com/reel/DdpIAXMBr0a/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/817134900_18238883164316302_522849623621865901_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=63P8KAa_BGQQ7kNvwGsUQA3&_nc_oc=Ado7Vg2DZhGWbd9T8fjBKihm3iR9UhliYx_PvPWte_T__VGqG2yAGRobqjO7bZYjPjbuiLtdpbjVIRq7Q3JFdvre&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQI3tiSirQiKRbLdA36GeJ7LHkUx5P6Vdn-j9UMX5QX3PvjwWO3C5OJ64DSfhFDKSnKhg87nBq62cw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVgU2RkW9xR6clV6uC2fKPTbGEieX3Uj1tVPJOv1YvVFw&oe=6B285737",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/817134900_18238883164316302_522849623621865901_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5ohKEPcdBzIQ7kNvwFMkD8d&_nc_oc=Ado0OQWENr1LoxvoJI3S3NCRXrMoxbPhOhuI2EZKJ0-4_9S8uBf5Up4hYzrcMLVcRrfWWOplcdXSQcmsanLYKysf&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQKNMSTRB5pEJRi_gT2t-mOCGdBfxMfV5eqfHRri0rOLS4wftO0Or_G7plq52CCSdZt8fVXJElsG7A&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVx4IK9FU6bYAs6RRsgvL1ltSsMW-D-nAONccHvO77mnw&oe=6B29A8B7",
       "timestamp": "2026-09-23T20:07:27+0000",
       "diaSemana": 3,
       "hora": 17,
@@ -1987,7 +1991,7 @@
       "formato": "Reel",
       "legenda": "Descobrir que o plano foi cancelado só na hora da consulta pode ser desesperador. Antes de aceitar, registre tudo e entenda se essa exclusão foi feita corretamente.\n\n#planodesaude #direitodopaciente #cancelamentoindevido",
       "permalink": "https://www.instagram.com/reel/Dd7Qg7PhIqN/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/830197224_18239687083316302_3708950156982237274_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GEjJDA2xo68Q7kNvwFigP5O&_nc_oc=AdoKQJZOO37ijvUxZ-jVOFIFM4WyeRAIwSmau69acN3-rTSHgD6QLPPx0ulULGgDpht-W5wLWqmf-OKvx2PM-FmD&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQLDX9yqDw3UD6zdrnkdXWVTYKY3NxluFoV4vV_aE5viDyVVBM7KRbcgTh88lEh2yMRDo_xMiQ7KbA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQX38St9UHN96vzGRVkdP8SgtUbQ-3Rt1RYNpHnV1Ec5rg&oe=6B2872A3",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/830197224_18239687083316302_3708950156982237274_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1EPmqyurRS4Q7kNvwFQDhPl&_nc_oc=AdoSXIy56Q7zv9-0sxx3oeIuG168ve84wEQ_oCYhgUie-7_LaTzuankgZbu0L7M3LtJNMea2ZZwyMxuvv48GJqcZ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQIyxhOiFYOT62iDf0YsgUC8fkBDR3ujk9GmBmmvbkDpdRrTBmExpyrnkx6ojSxKF0HyYVtuN-KJdw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQV_yQ1vP24N1vJeyJyBeAS7LijeA_7Q9vALoZE0RYxhGA&oe=6B29C423",
       "timestamp": "2026-09-30T21:05:19+0000",
       "diaSemana": 3,
       "hora": 18,
@@ -2005,7 +2009,7 @@
       "formato": "Reel",
       "legenda": "Passou de 50 já começa a ficar sério 😂 \n\n#advocacia #paccolaepelegrini #comoeureagiria",
       "permalink": "https://www.instagram.com/reel/Ddt0rzUxYUU/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/823869325_18239086258316302_6921841094655796742_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8MD_nCHHYXAQ7kNvwH9FW8H&_nc_oc=Adr0x5KCWvvM8q_Pp07W31AHcD_I7aw_PGAGxEWCuzti5Hezgq47a-ycRCkD2-fBX65RwCWtQw3fBkhwxnPgLcmv&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nGkUtKRfgg87oNGBJIG2Zg&_nc_tpa=Q5bMBQIBKFvojha1KN9p3DnFJ_Gb6HCQUZzVu8Grzx8s-PyqAJZKhnxjDifBVOc6zlVoLpqxIwrK4zS0NA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVSi633AnJOFnPWFVU6dSMO0iahgDPxVViXr6W8uOa_8A&oe=6B28699C",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/823869325_18239086258316302_6921841094655796742_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=dxrWdsuli64Q7kNvwGmU3GB&_nc_oc=AdpQmPiypy8ZLGE7UW84DjlvQxKnjPhbL6fYgEvppq4L6Q9rhEHLmIWzdqNXGkZhoCeouH3aK99cb6Xfu88xy_Wy&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=MBndLtcIGnavnEKIDwHAmA&_nc_tpa=Q5bMBQKQsKU9zprEB7DH5ZXlIhe9KhWTdac1eRM_ejiF3PBBr4RHubFbCA6BYmPDMLG1rpIFD3mRFyonYg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWNul0EyGiQFcoI6SlSl3QRhGWHLqFi5EWhGyMUdj8_Aw&oe=6B29BB1C",
       "timestamp": "2026-09-25T15:54:37+0000",
       "diaSemana": 5,
       "hora": 12,
@@ -2015,7 +2019,7 @@
       "compartilhamentos": 25,
       "alcance": 11899,
       "interacoes": 299,
-      "visualizacoes": 17644,
+      "visualizacoes": 17645,
       "engajamento": 2.51
     }
   ],
@@ -2025,29 +2029,29 @@
       "formato": "Reel",
       "legenda": "Sempre tem uma 🤣 \n\n#advocacia #direitotrabalhista #escala6x1",
       "permalink": "https://www.instagram.com/reel/Df22iXDhZdk/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/910869298_18245441401316302_4523119155564654153_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gzKR05WwyRwQ7kNvwFt2qF9&_nc_oc=Adpb-d4dkr5xU55uUKajz6RAfpDCSAXGnzvFEtHSJt0DNTYhL9iUzHIx6SmAaMWEx3dZ_ppqTi6rG1JDxcC1Jss7&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=mZlW-d9GZxPGtpqaMRngQg&_nc_tpa=Q5bMBQI0-rXf_Axm1JsQX0UHJqqt45-NqZ7Uze6HmIi6i1ZhoIv9lzruiwEKMvOIy7UtC2ZJ30Fm1vQOIw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXBvbnXpDeS4T7nNHg7UYjYbbF-0Ose2UOqZIXcQ9a3Sw&oe=6B285D3C",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/910869298_18245441401316302_4523119155564654153_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gzKR05WwyRwQ7kNvwFyJc8R&_nc_oc=AdrU4YsyCZdK39m19GLvKveEk16v1hJrHazuY6oUGiWAGF0KlCf3PO1dMV4DKJjGIcIE_bfTTY2odS0IIC9ARJfk&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=oYCnIcHXt9QDMhXRKdwZEQ&_nc_tpa=Q5bMBQL7MgE7Hl296_h8B_QhCDDFVpxONCGwXCgpPPbTnMGvr_z3UqYhh4Jx921tfaPDnQmg6OPfxrs0Xg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVxzlupBfUOtIizNngM6h3usq3kgbIinwc3MYcRcOaYIQ&oe=6B29AEBC",
       "timestamp": "2026-11-17T21:09:19+0000",
-      "likes": 45315,
-      "comentarios": 162,
-      "interacoes": 45477
+      "likes": 46534,
+      "comentarios": 167,
+      "interacoes": 46701
     },
     {
       "id": "18001388387703723",
       "formato": "Reel",
       "legenda": "Advogada boa faz assim! 😅 \n#advocacia",
       "permalink": "https://www.instagram.com/reel/DTQ8JpGkods/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/612944908_909054788376800_8818878139115335763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RAgVXnRX4eEQ7kNvwFII44H&_nc_oc=AdrTTz-bU3VvIhaC6WOFMyzHECvuaNY2hwQcgL29mkMFKCWpJqdDe8-vyrZwpQmVi0l2NovmoxZGRPsvz2ybK0S_&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4zqryB-ejD9Z41-AeMe7Pw&_nc_tpa=Q5bMBQL5iAVPonrtD_L608-IfXsFU_x99Vh3JW55YEEmERBG4RuA5n0lrNrUus5hhsrmBOF2ebvMYXs4nw&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQU6b48WGcHWvu-c4WEcSsgCKBntei6dVhNIwLFndNeApQ&oe=6B286ABD",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/612944908_909054788376800_8818878139115335763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RAgVXnRX4eEQ7kNvwFeKHXQ&_nc_oc=AdqK9jvAiY2EUhm5HqaZdBsejTrcwHHhyGxCKmxHpUcrl2JuAFe81dsd9Jxu-owMaDAeVNIc-r40Ibn9ZDUcTDH6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=BchC7aAahvL4iVD91BTzCA&_nc_tpa=Q5bMBQKiOqU3kOu8YjXdECBrj-_LMJ3qaRLDYnEeB0fPFV1i_8_x-DBT0IMcxZQXC4F0_aOrApayboe-XQ&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQVrdZ3NiofHTTkrHeFZpzYs-YuwHZqaLY0n909PeiH73Q&oe=6B29BC3D",
       "timestamp": "2026-01-08T21:25:18+0000",
-      "likes": 14614,
+      "likes": 14613,
       "comentarios": 147,
-      "interacoes": 14761
+      "interacoes": 14760
     },
     {
       "id": "18216748786355198",
       "formato": "Reel",
       "legenda": "É sempre assim… \n\n#advocacia #paccolaepelegrini #direitobancário",
       "permalink": "https://www.instagram.com/reel/DeSVn1ABtdU/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/839806357_18240690391316302_2506361963985891683_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QrzaXpC7bEUQ7kNvwFZ7J98&_nc_oc=AdpUHGLjTcW43edIKksnsoAyqWIk5EG_ASalbIkFd9dxorVcvq_6CrtsLJZJS9vmNt4fbrzy-ZgFDb5JzM4hs27x&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=mZlW-d9GZxPGtpqaMRngQg&_nc_tpa=Q5bMBQLGLjFnudhiGKvq-dVbpQjV3yLEPTE1W1qIAHu3JYHm5MB5Pz25OxyBxgb1z6kTgr0Sq4izxaY1rw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXiYm2EXC8jshZIueQLEw4Z43dBIw5EoMlQKDuhhqAowA&oe=6B287E53",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/839806357_18240690391316302_2506361963985891683_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QrzaXpC7bEUQ7kNvwFdojWW&_nc_oc=Adqre6w1t3Cn4sR0_AMvbEzfmmkrnXqgxQiuuNcQdnXwmLGODvHQXki_v3OjYQ4Zk6YRHWZ8o3N-oktQ79bmz7RB&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=TWEYjr5WYpoGtFuxbFOL-Q&_nc_tpa=Q5bMBQJ9Ib5-adnQ4D3SNLfmMXh_wEaggRk1mq8VIqseSp9bGsQx3BusYYDZaLF0Hm0Uj7zw1u_B5DUUSQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUdTC8Q9vwAv_vTCLB9SKDE_CHZ3xJ4MnMxcUmYjjjbAw&oe=6B29CFD3",
       "timestamp": "2026-10-09T20:12:24+0000",
       "likes": 2664,
       "comentarios": 7,
@@ -2058,7 +2062,7 @@
       "formato": "Reel",
       "legenda": "Já faz parte da minha rotina \n\n#advocacia #paccolaepelegrini #dívidas",
       "permalink": "https://www.instagram.com/reel/DcB0TlfRD4T/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/774236838_18234236218316302_4623810770952998850_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=XR7KZ51I7JMQ7kNvwHOYjMT&_nc_oc=AdoWEbz7A9Ds4xtvlhFga2BmB_3na1JwwBKk0AB-gjAP3jL3GDVKsqItJWymJPVceJ_Xs5a6VdHsaRMVEoKMRgn-&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Kyw-OCXNX5dX0ZN0taZLkw&_nc_tpa=Q5bMBQL_mX7E9VRoSJkXiezJJkIOzmj7Os59xZCdgNfDuoHvJrFmSYv9aefx9-nDskCeVdcFvVUUSeATMg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUIbvL6F9CfyFt2QTyJgh4O1kjWtjCrDq2FoFauiN-6zw&oe=6B2867B4",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/774236838_18234236218316302_4623810770952998850_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=XR7KZ51I7JMQ7kNvwFJlHx_&_nc_oc=AdpecUKCfeYFaKmUUESwL0NknCiVYV5LT1Nus0IfOJgchIiLniwl2kynh0U5L0ZXkQs_adgxj6Uyjc8RLmRY-32N&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=TWEYjr5WYpoGtFuxbFOL-Q&_nc_tpa=Q5bMBQI3De-98JCF2CvYow4NpUCPY4dL39UhGq44PmlSXYHr_G1Co-X_4wA2hZrgoknEEGMHjJnyDcD2Jw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWmoGieRMe_YKaaxoKHOBJNCc3oW4pApqYyd7_OtlYfvw&oe=6B29B934",
       "timestamp": "2026-08-14T17:10:23+0000",
       "likes": 1357,
       "comentarios": 1,
@@ -2069,7 +2073,7 @@
       "formato": "Reel",
       "legenda": "Por trás de cada cliente, existe uma história!",
       "permalink": "https://www.instagram.com/reel/DT3Kdc9EVyy/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/621476726_2137202150352522_4931021056553556855_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4hyBx4z6URwQ7kNvwH-K8i5&_nc_oc=Adr4aj0F5tz5qMATX0EyOFy2s_g2rIN-67z-2aQtsUXO76WljYJSytH0lLanVMFsKyqZtT8J7fjSE5ghEg_lkW3Z&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=DXWE4I5GICTGOMSRAVSBQg&_nc_tpa=Q5bMBQJG0pW9__XuaTzkjad2m8XPBEe6YaR6Wvid0QsnHpmOOMRJ5u-BTndPnfIUwnm11pKnCVJlU5VrtQ&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQVLMGHUtcZ0ssKnuFJqFDWMW53qytlxS139E9BNeHUeyA&oe=6B2887FD",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/621476726_2137202150352522_4931021056553556855_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4hyBx4z6URwQ7kNvwEf-gdg&_nc_oc=Adr_B7SzM6PWXV3W_u5cE5PtNAkBDYi_zHsvRqBhVSVB_o9umDja-z78AiJMleXb51UlvhniYYOvAvSzRfV--FFi&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=BchC7aAahvL4iVD91BTzCA&_nc_tpa=Q5bMBQL62nNvIUqCMuWkdxa-LjjnlpDEZjMZUEWwLUqv5sf_imGWNN2FPUjpMZBXG0HDxlUxhAIjkX7uSA&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQU2E3WYlgu3LahQQfwykjYni8Wwe-GstZYzz3y1UVo5zw&oe=6B29D97D",
       "timestamp": "2026-01-23T17:41:42+0000",
       "likes": 645,
       "comentarios": 3,
@@ -2080,18 +2084,18 @@
       "formato": "Reel",
       "legenda": "Aqui a gente não exclui ninguém \n\n#advocacia #paccolaepelegrini #direitobancário",
       "permalink": "https://www.instagram.com/reel/De2OnbphBFd/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/863195176_18242313850316302_6067794648805618372_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=a1tXNV0ibNkQ7kNvwFLwxzu&_nc_oc=AdrvNTa7VpDRhojwwsQa_5TeKNbA-Bd2kIbUbQkstIdxAR_n2aPbPt5LYdi51HG6GuHNPwizQE8So4gZRXeBfwvS&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=mZlW-d9GZxPGtpqaMRngQg&_nc_tpa=Q5bMBQJYuSdcYm6PMTyxS9qbzyBTXarivMX8EWx1pkYfxMqTonYwd4d4-2XSAQn2hhPpJja7cmiJtNVObA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWFaDaUXxm9OxkRtIjRnG_EhGlLsf3ow1SShI3P2UblDw&oe=6B287E89",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/863195176_18242313850316302_6067794648805618372_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=a1tXNV0ibNkQ7kNvwEk8gxI&_nc_oc=AdpdTsyAu97fjeTz6wWtfF4Exd7gg7oAWGBSyEXcdFZzR4cT6eXWZfHo-1yf1qVVgz5JvDl8lyPxLYRvIaoA3d_m&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=oYCnIcHXt9QDMhXRKdwZEQ&_nc_tpa=Q5bMBQJa2hUveOuap1jZzkX99qb5144H5XDitNB35iPcIjsVHBGL-RjKZMzUgXwsDA_6y7Uhtr0E_OZo2g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVZ60-fiUHAo_IIykPke-oh2rSnVO6J-OLbTZGMgRG9sQ&oe=6B29D009",
       "timestamp": "2026-10-23T18:44:30+0000",
-      "likes": 629,
+      "likes": 628,
       "comentarios": 10,
-      "interacoes": 639
+      "interacoes": 638
     },
     {
       "id": "17863965432655594",
       "formato": "Reel",
       "legenda": "Apenas observo \n\n#advocacia",
       "permalink": "https://www.instagram.com/reel/DWzb4moB7VV/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/659108795_1654908632601317_258906562698464959_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=IXgQ0Fh1s_IQ7kNvwEDEvll&_nc_oc=Adp9QlmpAOUEaEgL0mknDdLx8OvS37geHHXE4Xbf4AkDqsIYMYb0nU4d8hwPC6TvWchsOXrrYdCxwSKOn6s7jql8&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wihKFED9LXrHvbQIktIT_A&_nc_tpa=Q5bMBQLR5ouqdG26Hzt86tauMTww8e3Dv40Xm7XZkhXdLHXNrBhl4RhMdbCSy510HyEFWM09up8b8IC3DA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXFq-AKkcrqM-x3KpzMOOm2KlCChfh0w1nfx149O5B_2A&oe=6B285B02",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.71878-15/659108795_1654908632601317_258906562698464959_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VQ6BYEx2lisQ7kNvwHvSMNT&_nc_oc=AdpZkh4lL5QXZInwJZ6IADRT_Hw9p9OVYtnxAJNWB5FKlzSwWI5P-ERUbzNicVRDeJkSktfCdUDk85RGxPDw0JVs&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=thPnw3NiSj3rgu60ngHX8w&_nc_tpa=Q5bMBQIoysSX8GLTXmk--qF0KrDa8z5ZeLbaA2aYzziGgoMpAlDQPnrAEMLX4me68vhrCKcA-O8oihLqog&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWqrXF-EkVrOWYotoWtDcyEcYdxTdmNZULY20K6Yc_rbg&oe=6B29AC82",
       "timestamp": "2026-04-06T20:30:02+0000",
       "likes": 482,
       "comentarios": 4,
@@ -2102,7 +2106,7 @@
       "formato": "Reel",
       "legenda": "Pra não deixar passar a trend! 😅\n\n#advocacia #paccolaepelegrini #direitobancário",
       "permalink": "https://www.instagram.com/reel/Db9Ahd8hwt8/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/773360088_18234017869316302_1685594056545146974_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qMzCG0BjMXYQ7kNvwFVwUa5&_nc_oc=AdoEp7mPWjeJi_aedHqAH2EKn2j6sbvdlebgcmlmEX2enl2DLNIdnIFuAxA6BBZKmWlyPbUIXO6fZR1M_O2UhTpB&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Kyw-OCXNX5dX0ZN0taZLkw&_nc_tpa=Q5bMBQKEJqZzIqtYDcUsLkdv_DCu6q7_5srscthh_ByPefD0dmsJwqev9zd_xbp6Yeg1_fp_511JbojJLQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXkUpn1N2UsMlPrKIb3YyKOXGcUYtKYdWwiIXXJQYNPzw&oe=6B285F31",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/773360088_18234017869316302_1685594056545146974_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qMzCG0BjMXYQ7kNvwF9xVwU&_nc_oc=AdovNHSiIbdNoTCOA9_pOGYrmEogPHsco-PYE3wV-Xy4o1QNoc9C4sCylEDseY6II4CbVpwFb5VhrpsCMpCwb-qw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=TWEYjr5WYpoGtFuxbFOL-Q&_nc_tpa=Q5bMBQI7UcQBQHqR-kPeFeqz4RYY8A2F5BBIaJupagLzQfz2-uRqPtT2BdKnYa5_0FF80HWoGMMHfmLN0g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQU9QyJxtBIJMlgqZt57qj9Xf7D_Ss7XZM0DEbDUv_fd2g&oe=6B29B0B1",
       "timestamp": "2026-08-12T20:21:35+0000",
       "likes": 422,
       "comentarios": 10,
@@ -2113,7 +2117,7 @@
       "formato": "Reel",
       "legenda": "E essa não vai ser a última vez 👍🏻 \n\n#advocacia #paccolaepelegrini #gov",
       "permalink": "https://www.instagram.com/reel/Dd4pQEABwI2/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/831423674_18239574583316302_4683237577537440192_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Sar8MX2HTtIQ7kNvwGXFCeU&_nc_oc=Adq8GfZinrQbSdiHZFrc-kJOb1hbpX2C47KW3zL_atoHWVwSG3Obg378pWBlljj1_V0PjMLQ5nmlg4UldsPV7xps&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Kyw-OCXNX5dX0ZN0taZLkw&_nc_tpa=Q5bMBQJeZMYbgTGwG8kEUy-QXCsLM1hFyaGzEfmrMzNVu3W9mj_azSK-9XUqXJtriOzYA7Sl0mbE_l4X9A&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQURTBcHm9sWSpGFBGXIEE8MTpvo7qv2rGpTE7DhcF6y4g&oe=6B2860BC",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/831423674_18239574583316302_4683237577537440192_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=m9htMHTXiM0Q7kNvwH4o2wS&_nc_oc=AdoTU-InhYbV6Ni3wf_s5UK_0LySGpPo5SqsYweFpWnsUiUvCyWVrGGa835mHR-RMf-87RHW2bGxJEkitIrQRSb9&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=TWEYjr5WYpoGtFuxbFOL-Q&_nc_tpa=Q5bMBQJLPpazpJIG56g7ocDsnrZYmMEgdsHRjTD0Hyn_h0UV8y4OIp3Pp7kpFsU_c_OTXfSHIlld3q0pPQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUm9HmRmy090-Rr2nj70M02PwOLZX97M5bK4IfTXyNdOQ&oe=6B29B23C",
       "timestamp": "2026-09-29T20:44:21+0000",
       "likes": 391,
       "comentarios": 4,
@@ -2124,14 +2128,14 @@
       "formato": "Reel",
       "legenda": "Tem que agendar horário até pra isso… \n\n#paccolaepelegrini #diadasbruxas #halloween",
       "permalink": "https://www.instagram.com/reel/DfKba3txgrc/",
-      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/876310527_18243407812316302_4277157438460646227_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=59jTg-dXOoUQ7kNvwGGSQGB&_nc_oc=AdrvPdhX6R1aAKWxvC7s9ksSoevUsnqVxt6kORLzzWalClnyuEqGhxh3Mm_xGDRGFmBNB-cMAvnpNT2BCLsMVHLz&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=mZlW-d9GZxPGtpqaMRngQg&_nc_tpa=Q5bMBQLFCzM2w7WPIGKos7iXCoI_l9C1JiCiO968Zh3CGlclGlvu7N-W6B-uBi9iyrxfjPaCpzcp4c3Wtw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVEYj5jbC3xBaZRIRadCT_t8DxsZiPPV6Ad3-A6pCwxgQ&oe=6B2873C8",
+      "miniatura": "https://scontent.cdninstagram.com/v/t51.82787-15/876310527_18243407812316302_4277157438460646227_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=59jTg-dXOoUQ7kNvwEdVM6s&_nc_oc=AdrQh10HOiJk1Z10XQGK9wUOeHrpW7eLZ9cA-F1Lit7kZD9Yfcqkc89fTcVLqZHo6pby-KIoqbFcVeqR4kdcnwfX&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=oYCnIcHXt9QDMhXRKdwZEQ&_nc_tpa=Q5bMBQJEChTBOTyBJXuspYIDtccf9N2jOeJmyvx9aBq7gR12P1iCUEQC3o2lALIq1vENLcUYwI3WLaGcdw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWQuJrSWxvXJky86IaWgeUYdm27mWDkHMizjDcqaTk1mw&oe=6B29C548",
       "timestamp": "2026-10-31T15:01:36+0000",
       "likes": 322,
       "comentarios": 10,
       "interacoes": 332
     }
   ],
-  "totalPostsTudo": 928,
+  "totalPostsTudo": 929,
   "demografia": {
     "age": [
       {
@@ -2140,41 +2144,41 @@
       },
       {
         "chave": "18-24",
-        "valor": 226
+        "valor": 231
       },
       {
         "chave": "25-34",
-        "valor": 2415
+        "valor": 2419
       },
       {
         "chave": "35-44",
-        "valor": 3637
+        "valor": 3641
       },
       {
         "chave": "45-54",
-        "valor": 3876
+        "valor": 3891
       },
       {
         "chave": "55-64",
-        "valor": 3570
+        "valor": 3583
       },
       {
         "chave": "65+",
-        "valor": 3104
+        "valor": 3117
       }
     ],
     "gender": [
       {
         "chave": "F",
-        "valor": 9844
+        "valor": 9869
       },
       {
         "chave": "M",
-        "valor": 5620
+        "valor": 5645
       },
       {
         "chave": "U",
-        "valor": 1388
+        "valor": 1392
       }
     ],
     "city": [
@@ -2184,11 +2188,11 @@
       },
       {
         "chave": "São Paulo, São Paulo (state)",
-        "valor": 1026
+        "valor": 1027
       },
       {
         "chave": "São Luís, Maranhão",
-        "valor": 80
+        "valor": 81
       },
       {
         "chave": "Rio de Janeiro, Rio de Janeiro (state)",
@@ -2220,7 +2224,7 @@
       },
       {
         "chave": "Campo Grande, Mato Grosso do Sul",
-        "valor": 114
+        "valor": 115
       },
       {
         "chave": "Parnamirim, Rio Grande do Norte",
@@ -2244,7 +2248,7 @@
       },
       {
         "chave": "Teresina, Piauí",
-        "valor": 53
+        "valor": 52
       },
       {
         "chave": "Feira de Santana, Bahia",
@@ -2260,7 +2264,7 @@
       },
       {
         "chave": "Guarulhos, São Paulo (state)",
-        "valor": 106
+        "valor": 105
       },
       {
         "chave": "Sorocaba, São Paulo (state)",
@@ -2276,7 +2280,7 @@
       },
       {
         "chave": "São Bernardo do Campo, São Paulo (state)",
-        "valor": 62
+        "valor": 63
       },
       {
         "chave": "Santos, São Paulo (state)",
@@ -2284,7 +2288,7 @@
       },
       {
         "chave": "Natal, Rio Grande do Norte",
-        "valor": 604
+        "valor": 605
       },
       {
         "chave": "Araçatuba, São Paulo (state)",
@@ -2292,7 +2296,7 @@
       },
       {
         "chave": "Salvador, Bahia",
-        "valor": 443
+        "valor": 447
       },
       {
         "chave": "Bauru, São Paulo (state)",
@@ -2300,23 +2304,23 @@
       },
       {
         "chave": "Goiânia, Goiás",
-        "valor": 105
+        "valor": 106
       },
       {
         "chave": "Fortaleza, Ceará",
-        "valor": 127
+        "valor": 129
       },
       {
         "chave": "Manaus, Amazonas",
-        "valor": 83
+        "valor": 85
       },
       {
         "chave": "Marília, São Paulo (state)",
-        "valor": 56
+        "valor": 57
       },
       {
         "chave": "Caicó, Rio Grande do Norte",
-        "valor": 54
+        "valor": 55
       },
       {
         "chave": "Aracaju, Sergipe",
@@ -2340,7 +2344,7 @@
       },
       {
         "chave": "Santo André, São Paulo (state)",
-        "valor": 65
+        "valor": 66
       },
       {
         "chave": "Curitiba, Paraná",
@@ -2356,7 +2360,7 @@
       },
       {
         "chave": "Campinas, São Paulo (state)",
-        "valor": 141
+        "valor": 142
       }
     ],
     "country": [
@@ -2402,7 +2406,7 @@
       },
       {
         "chave": "BR",
-        "valor": 16752
+        "valor": 16807
       },
       {
         "chave": "SE",
@@ -2473,11 +2477,11 @@
         "valor": 1
       },
       {
-        "chave": "MX",
+        "chave": "GR",
         "valor": 1
       },
       {
-        "chave": "GR",
+        "chave": "MX",
         "valor": 1
       },
       {
@@ -2490,7 +2494,7 @@
       },
       {
         "chave": "ES",
-        "valor": 9
+        "valor": 8
       },
       {
         "chave": "AR",
@@ -2511,10 +2515,10 @@
     ]
   },
   "funil": {
-    "alcance": 4443,
-    "interacoes": 1845,
-    "visitasPerfil": 206,
-    "cliquesLink": 4,
-    "seguidores": 17079
+    "alcance": 4003,
+    "interacoes": 2030,
+    "visitasPerfil": 155,
+    "cliquesLink": 6,
+    "seguidores": 17145
   }
 }
