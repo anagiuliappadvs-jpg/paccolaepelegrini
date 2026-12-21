@@ -4,154 +4,177 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dashboard de Instagram</title>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <!-- tema salvo antes de pintar (evita piscar claro/escuro) -->
+  <script>try { var t = localStorage.getItem("kit-tema"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="kit/kit.css?v=1" />
+  <link rel="stylesheet" href="styles.css?v=4" />
+  <!-- Three.js (só para o 3D). "integrity" no import map vale nos navegadores que já suportam; os demais carregam sem checar. -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    },
+    "integrity": {
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js": "sha384-IDC7sAMAIMB/TZ6dgKKPPAKZ2bXXXP8+FBMBC8cU319eBhKITx+PaalhfDkDNH28",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js": "sha384-aJoe4qqS/DgF2jh9njAuvA6QIveJYoCuYOfYjdFY8P3eawzmc9bEQ40jq2TvOyuP"
+    }
+  }
+  </script>
 </head>
 <body>
-  <div id="carregando" class="carregando">Carregando dados…</div>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div id="carregando" class="carregando"><span class="pulso"></span>Carregando dados…</div>
 
   <main id="app" hidden>
     <!-- Cabecalho -->
-    <header class="topo">
+    <header class="topo glass">
       <div class="perfil">
         <img id="foto" class="foto" alt="" />
-        <div>
+        <div class="perfil-txt">
+          <span class="crumb">Instagram · painel 360°</span>
           <h1 id="nome">—</h1>
           <a id="handle" class="handle" target="_blank" rel="noopener">@—</a>
           <p id="bio" class="bio"></p>
         </div>
       </div>
-      <div class="atualizacao">
-        <span class="ponto"></span>
-        <span id="atualizado">—</span>
+      <div class="topo-acoes">
+        <span class="chip cy atualizacao"><span class="ponto"></span><span id="atualizado">—</span></span>
+        <button class="btn icon ghost" id="temaBtn" type="button" title="Alternar tema claro/escuro" aria-label="Alternar tema claro/escuro">◐</button>
       </div>
     </header>
 
-    <!-- Visao geral -->
-    <section class="cards" id="cards"></section>
+    <div class="grid">
+      <!-- Visao geral -->
+      <section class="kpis" id="cards" aria-label="Visão geral"></section>
 
-    <!-- Crescimento + Formato -->
-    <section class="grade-2">
-      <div class="painel">
-        <h2>Crescimento de seguidores</h2>
-        <canvas id="grafCrescimento"></canvas>
+      <!-- Crescimento + Formato -->
+      <section class="card c8">
+        <div class="card-h"><h3>Crescimento de seguidores</h3><div class="grow"></div><span class="sub" id="crescPeriodo"></span></div>
+        <div id="grafCrescimento" class="chart"></div>
         <p class="nota" id="notaCrescimento"></p>
-      </div>
-      <div class="painel">
-        <h2>Engajamento por formato</h2>
-        <canvas id="grafFormato"></canvas>
-      </div>
-    </section>
+      </section>
+      <section class="card c4">
+        <div class="card-h"><h3>Engajamento por formato</h3></div>
+        <div id="grafFormato" class="chart"></div>
+        <div id="legFormato" class="legend leg-centro"></div>
+      </section>
 
-    <!-- Funil + Audiencia genero -->
-    <section class="grade-2">
-      <div class="painel">
-        <h2>Funil de conversão</h2>
-        <div id="funil" class="funil"></div>
-      </div>
-      <div class="painel">
-        <h2>Audiência por gênero</h2>
-        <canvas id="grafGenero"></canvas>
-      </div>
-    </section>
-
-    <!-- Audiencia idade + cidades -->
-    <section class="grade-2">
-      <div class="painel">
-        <h2>Audiência por faixa etária</h2>
-        <canvas id="grafIdade"></canvas>
-      </div>
-      <div class="painel">
-        <h2>Principais cidades</h2>
-        <canvas id="grafCidade"></canvas>
-      </div>
-    </section>
-
-    <!-- Melhores horarios -->
-    <section class="painel">
-      <h2>Melhores horários para postar</h2>
-      <p class="sub">Engajamento médio por dia da semana × hora (mais escuro = melhor)</p>
-      <div id="heatmap" class="heatmap"></div>
-    </section>
-
-    <!-- Sugestoes baseadas em dados -->
-    <section class="painel">
-      <h2>Sugestões baseadas nos seus dados</h2>
-      <p class="sub">Geradas a partir do que já funciona — sempre revise pela conformidade OAB.</p>
-      <ul id="sugestoes" class="sugestoes"></ul>
-    </section>
-
-    <!-- Desempenho dos posts -->
-    <section class="painel">
-      <div class="cabecalho-tabela">
-        <h2>Desempenho dos posts</h2>
-        <div class="filtros">
-          <select id="filtroFormato">
-            <option value="">Todos os formatos</option>
-            <option value="Reel">Reels</option>
-            <option value="Carrossel">Carrossel</option>
-            <option value="Foto">Foto</option>
-          </select>
+      <!-- Alcance x interacoes por mes (3D) -->
+      <section class="card c12">
+        <div class="card-h">
+          <h3>Alcance × interações por mês</h3>
+          <span class="sub">soma dos posts analisados, por mês de publicação</span>
+          <div class="grow"></div>
+          <div class="seg" id="seg3d" role="group" aria-label="Tipo de gráfico"><button type="button" data-v="2d">Colunas</button><button type="button" class="on" data-v="3d">Torres 3D</button></div>
         </div>
-      </div>
-      <div class="tabela-wrap">
-        <table id="tabela">
-          <thead>
-            <tr>
-              <th>Post</th>
-              <th data-ordenar="timestamp">Data</th>
-              <th data-ordenar="formato">Formato</th>
-              <th data-ordenar="likes" class="num">❤</th>
-              <th data-ordenar="comentarios" class="num">💬</th>
-              <th data-ordenar="salvos" class="num">🔖</th>
-              <th data-ordenar="alcance" class="num">Alcance</th>
-              <th data-ordenar="engajamento" class="num">Engaj.</th>
-            </tr>
-          </thead>
-          <tbody id="corpoTabela"></tbody>
-        </table>
-      </div>
-    </section>
+        <div id="legMes" class="legend"></div>
+        <div id="g3d" class="three-host"></div>
+      </section>
 
-    <!-- Top e piores -->
-    <section class="grade-2">
-      <div class="painel">
-        <h2>🏆 5 melhores posts</h2>
-        <div id="melhores" class="lista-posts"></div>
-      </div>
-      <div class="painel">
-        <h2>📉 5 que menos engajaram</h2>
-        <div id="piores" class="lista-posts"></div>
-      </div>
-    </section>
+      <!-- Funil + Audiencia genero -->
+      <section class="card c7">
+        <div class="card-h"><h3>Funil de conversão</h3><div class="grow"></div><span id="funilSeg" class="chip"></span></div>
+        <div id="funil" class="chart"></div>
+      </section>
+      <section class="card c5">
+        <div class="card-h"><h3>Audiência por gênero</h3></div>
+        <div id="grafGenero" class="chart"></div>
+        <div id="legGenero" class="legend leg-centro"></div>
+      </section>
 
-    <!-- Melhores de todos os tempos -->
-    <section class="painel">
-      <h2>🏅 Melhores posts de todos os tempos</h2>
-      <p class="sub">Ranking por interações (curtidas + comentários) entre todos os <span id="totalTudo">—</span> posts da conta.</p>
-      <div id="topTudo" class="lista-posts ranking"></div>
-    </section>
+      <!-- Audiencia idade + cidades -->
+      <section class="card c6">
+        <div class="card-h"><h3>Audiência por faixa etária</h3></div>
+        <div id="grafIdade" class="chart"></div>
+      </section>
+      <section class="card c6">
+        <div class="card-h"><h3>Principais cidades</h3></div>
+        <div id="grafCidade" class="chart"></div>
+      </section>
 
-    <!-- Planejamento -->
-    <section class="painel">
-      <div class="cabecalho-tabela">
-        <h2>Planejamento de conteúdo</h2>
-        <span id="metaBadge" class="meta-badge"></span>
-      </div>
-      <div id="kanban" class="kanban"></div>
-    </section>
+      <!-- Melhores horarios -->
+      <section class="card c12">
+        <div class="card-h"><h3>Melhores horários para postar</h3><span class="sub">Engajamento médio por dia da semana × hora (mais forte = melhor)</span></div>
+        <div class="heat-wrap"><div id="heatmap" class="heatmap"></div></div>
+      </section>
 
-    <!-- Conformidade OAB -->
-    <section class="grade-2">
-      <div class="painel ok">
-        <h2>✓ Pode postar (OAB)</h2>
+      <!-- Sugestoes baseadas em dados -->
+      <section class="card c12">
+        <div class="card-h"><h3>Sugestões baseadas nos seus dados</h3><span class="sub">Geradas a partir do que já funciona — sempre revise pela conformidade OAB.</span></div>
+        <ul id="sugestoes" class="insights sugestoes"></ul>
+      </section>
+
+      <!-- Desempenho dos posts -->
+      <section class="card c12">
+        <div class="card-h">
+          <h3>Desempenho dos posts</h3>
+          <div class="grow"></div>
+          <div class="seg" id="filtroFormato" role="group" aria-label="Filtrar por formato">
+            <button type="button" class="on" data-v="">Todos</button><button type="button" data-v="Reel">Reels</button><button type="button" data-v="Carrossel">Carrossel</button><button type="button" data-v="Foto">Foto</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="tabela" class="tb">
+            <thead>
+              <tr>
+                <th>Post</th>
+                <th data-ordenar="timestamp">Data</th>
+                <th data-ordenar="formato">Formato</th>
+                <th data-ordenar="likes" class="r" title="Curtidas">❤</th>
+                <th data-ordenar="comentarios" class="r" title="Comentários">💬</th>
+                <th data-ordenar="salvos" class="r" title="Salvos">🔖</th>
+                <th data-ordenar="alcance" class="r">Alcance</th>
+                <th data-ordenar="engajamento" class="r">Engaj.</th>
+              </tr>
+            </thead>
+            <tbody id="corpoTabela"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Top e piores -->
+      <section class="card c6">
+        <div class="card-h"><h3>🏆 5 melhores posts</h3></div>
+        <div id="melhores" class="list lista-posts"></div>
+      </section>
+      <section class="card c6">
+        <div class="card-h"><h3>📉 5 que menos engajaram</h3></div>
+        <div id="piores" class="list lista-posts"></div>
+      </section>
+
+      <!-- Melhores de todos os tempos -->
+      <section class="card c12">
+        <div class="card-h"><h3>🏅 Melhores posts de todos os tempos</h3><span class="sub">Ranking por interações (curtidas + comentários) entre todos os <span id="totalTudo">—</span> posts da conta.</span></div>
+        <div id="topTudo" class="list lista-posts ranking"></div>
+      </section>
+
+      <!-- Planejamento -->
+      <section class="card c8">
+        <div class="card-h"><h3>Planejamento de conteúdo</h3><div class="grow"></div><span id="metaBadge" class="chip cy"></span></div>
+        <div id="kanban" class="kanban"></div>
+      </section>
+      <section class="card c4">
+        <div class="card-h"><h3>Meta do mês</h3><div class="grow"></div><span id="metaDesc" class="sub"></span></div>
+        <div id="metaAnel"></div>
+        <div id="metaTrilha" class="meta-trilha"></div>
+      </section>
+
+      <!-- Conformidade OAB -->
+      <section class="card c6 oab-card ok">
+        <div class="card-h"><h3>✓ Pode postar (OAB)</h3></div>
         <ul id="oabPermitidos" class="oab"></ul>
-      </div>
-      <div class="painel risco">
-        <h2>⚠ Evitar (OAB)</h2>
+      </section>
+      <section class="card c6 oab-card risco">
+        <div class="card-h"><h3>⚠ Evitar (OAB)</h3></div>
         <ul id="oabVedados" class="oab"></ul>
-      </div>
-    </section>
+      </section>
+    </div>
 
     <footer class="rodape">
       <p>Dashboard somente leitura · dados via Instagram Graph API · nenhum dado sensível exposto.</p>
@@ -159,7 +182,44 @@
     </footer>
   </main>
 
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-  <script src="app.js?v=2"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Flip.min.js" integrity="sha384-lg3+EgIwmxYq9YD4ix279pdUEasqmOS17fF+2mI/NEg6JHkawYaWYpJ6nKZenPOy" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Draggable.min.js" integrity="sha384-IJ0us7IOIdtwqJI237hVYv2U3Qt2IL5AkFeroJOnvSYXbNLBxkQ9xQ2sdidcbzTr" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/motion@12.23.12/dist/motion.js" integrity="sha384-L8F6MBCtza31dSRnyAsxhtWvL4lBh6NwQ27N+T2yd16CGe7UKTa7EVaTDmAP5Wv/" crossorigin="anonymous"></script>
+  <script>
+    // Se o GSAP não carregar (CDN fora do ar ou SRI recusado), um substituto mínimo
+    // aplica o estado final sem animar — os gráficos do kit continuam aparecendo.
+    if (!window.gsap) {
+      (function () {
+        function aplica(alvos, v) {
+          if (!alvos) return;
+          var lista = typeof alvos === "string" ? document.querySelectorAll(alvos) : (alvos.length != null && !alvos.style ? alvos : [alvos]);
+          Array.prototype.forEach.call(lista, function (o) {
+            for (var k in v) {
+              if (/^(duration|delay|ease|stagger|repeat|yoyo|onUpdate|onComplete|clearProps|transformOrigin)$/.test(k)) continue;
+              if (o && o.style && !(k in o)) o.style[k] = typeof v[k] === "number" && !/opacity|scale/.test(k) ? v[k] + "px" : v[k];
+              else if (o) o[k] = v[k];
+            }
+          });
+          if (v.onUpdate) v.onUpdate(); if (v.onComplete) v.onComplete();
+        }
+        var tw = { kill: function () {} };
+        var tl = { to: function () { return tl; }, from: function () { return tl; }, fromTo: function () { return tl; }, set: function () { return tl; } };
+        window.gsap = {
+          to: function (a, v) { aplica(a, v); return tw; },
+          set: function (a, v) { aplica(a, v); return tw; },
+          fromTo: function (a, f, v) { aplica(a, v); return tw; },
+          from: function () { return tw; },
+          timeline: function () { return tl; },
+          registerPlugin: function () {},
+          _substituto: true
+        };
+      })();
+    }
+  </script>
+  <script src="kit/kit-charts.js?v=1"></script>
+  <script src="kit/kit-ui.js?v=1"></script>
+  <script type="module" src="kit/kit-3d.js?v=1"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
